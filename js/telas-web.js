@@ -53,15 +53,11 @@ window.CasaEloTELAS_WEB = [
       menuWeb("visao") +
       '<div class="conteudo">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div class="h4" style="font-size:17px">Visão geral · novembro</div><span class="nota-fina">Dados de demonstração · 27 nov, 14:02</span></div>' +
-        '<div class="kpi-linha" style="margin:18px 0 24px">' +
-          '<div><b class="conta" data-para="38">38</b><span>parceiros ativos</span></div>' +
-          '<div><b class="conta" data-para="24">24</b><span>leads VIP hoje</span></div>' +
-          '<div><b>R$ 214 mil</b><span>a repassar</span></div>' +
-        "</div>" +
-        '<div style="display:flex;gap:32px;align-items:stretch">' +
+        '<div class="sub" style="margin-top:6px">38 parceiros ativos · 24 leads VIP hoje</div>' +
+        '<div style="display:flex;gap:40px;align-items:stretch;margin-top:30px">' +
           '<div style="flex:1.6;min-width:0">' +
-            '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><div style="font-size:13px;font-weight:600">Vendas por mês</div><div style="text-align:right;white-space:nowrap"><span style="font-size:22px;font-weight:700;color:var(--vermelho);font-variant-numeric:tabular-nums">R$ 4,2 mi</span><span class="nota-fina" style="display:block">em novembro</span></div></div>' +
-            '<svg class="linha-graf" viewBox="0 0 100 34" preserveAspectRatio="none" style="height:250px;margin-top:12px" aria-hidden="true">' +
+            '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><div style="font-size:13px;font-weight:600">Vendas por mês</div><div style="text-align:right;white-space:nowrap"><span style="font-size:24px;font-weight:700;color:var(--vermelho);font-variant-numeric:tabular-nums">R$ 4,2 mi</span><span class="nota-fina" style="display:block">em novembro</span></div></div>' +
+            '<svg class="linha-graf" viewBox="0 0 100 34" preserveAspectRatio="none" style="height:290px;margin-top:12px" aria-hidden="true">' +
               '<line x1="0" y1="7" x2="100" y2="7" stroke="#ECE6E1" stroke-width="0.2"/>' +
               '<line x1="0" y1="16" x2="100" y2="16" stroke="#ECE6E1" stroke-width="0.2"/>' +
               '<line x1="0" y1="25" x2="100" y2="25" stroke="#ECE6E1" stroke-width="0.2"/>' +
@@ -84,7 +80,6 @@ window.CasaEloTELAS_WEB = [
             "</div>" +
           "</div>" +
         "</div>" +
-        '<button type="button" style="background:none;border:0;padding:0;margin-top:24px;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--vermelho)" data-go="leads">Ver os leads VIP de hoje →</button>' +
       "</div>" +
     "</div>" },
 

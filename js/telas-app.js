@@ -1,6 +1,7 @@
 (function () {
   var I = window.CasaElo.icones;
   var CASA = '<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="rgba(255,255,255,.10)"/><circle cx="60" cy="60" r="40" fill="rgba(255,255,255,.16)"/><path d="M36 66 60 44l24 22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 62v22h36V62" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="73" r="4.5" fill="#fff"/></svg>';
+  var CASA_MIN = '<svg class="marca-abertura" viewBox="0 0 120 120" aria-hidden="true"><path d="M36 66 60 44l24 22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 62v22h36V62" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="73" r="4.5" fill="#fff"/></svg>';
   var LOGO = function (esp) { return '<div style="font-weight:700;letter-spacing:2.5px;font-size:15px">CASA ELO <span style="opacity:.85;font-weight:500">' + (esp || "PARTNERS") + "</span></div>"; };
 
 window.CasaEloTELAS = [
@@ -8,18 +9,12 @@ window.CasaEloTELAS = [
   { id: "boasvindas", kind: "phone", gate: true, tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Boas-vindas", rotuloLista: "1 · Boas-vindas (abertura)", vip: null,
-    html: '<div class="hero">' +
-      CASA +
-      '<div class="selo">PROGRAMA CONVIDADO · ACESSO RESTRITO</div>' +
+    html: '<div class="hero hero-abertura">' +
+      CASA_MIN +
       LOGO() +
-      '<p style="font-size:11.5px;opacity:.9;margin-top:8px;line-height:1.65">O programa fechado para corretores autônomos: imóveis exclusivos, comissão em dia e capacitação que destrava sua carreira.</p>' +
-      '<button class="botao" type="button" style="background:#fff;color:var(--vermelho);max-width:200px;margin:18px auto 0" data-salvar="Abrindo…" data-go="inicio">Começar agora</button>' +
-      '<button type="button" style="background:none;border:0;color:inherit;font-family:inherit;font-size:11px;opacity:.85;margin-top:14px" data-go="convite">Já é parceiro? <b>Entrar com convite</b></button>' +
-      '<div class="prova">' +
-        "<div><b class=\"conta\" data-para=\"38\">38</b>parceiros ativos</div>" +
-        "<div><b>R$ 4,2 mi</b>vendas no mês</div>" +
-        "<div><b>97%</b>repasses em dia</div>" +
-      "</div>" +
+      '<p class="tagline">Imóveis exclusivos, comissão em dia<br>e capacitação SejaAP.</p>' +
+      '<button class="botao" type="button" style="background:#fff;color:var(--vermelho);max-width:200px;margin:24px auto 0" data-salvar="Abrindo…" data-go="inicio">Começar agora</button>' +
+      '<button type="button" style="background:none;border:0;color:inherit;font-family:inherit;font-size:11px;opacity:.8;margin-top:14px" data-go="convite">Já é parceiro? <b>Entrar com convite</b></button>' +
     "</div>" },
 
   { id: "login", kind: "phone", gate: true, tab: null,
