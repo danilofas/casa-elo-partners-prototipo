@@ -52,31 +52,39 @@ window.CasaEloTELAS_WEB = [
     html: '<div class="corpo">' +
       menuWeb("visao") +
       '<div class="conteudo">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div class="h4" style="font-size:17px">Visão geral · novembro</div><span class="badge b-verde">dados ao vivo</span></div>' +
-        '<div class="sub">Dados de demonstração para aprovação do layout.</div>' +
-        '<div class="kpi-linha" style="margin:18px 0 20px">' +
+        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div class="h4" style="font-size:17px">Visão geral · novembro</div><span class="nota-fina">Dados de demonstração · 27 nov, 14:02</span></div>' +
+        '<div class="kpi-linha" style="margin:18px 0 24px">' +
           '<div><b class="conta" data-para="38">38</b><span>parceiros ativos</span></div>' +
           '<div><b class="conta" data-para="24">24</b><span>leads VIP hoje</span></div>' +
-          "<div><b>R$ 4,2 mi</b><span>vendas no mês</span></div>" +
-          "<div><b>R$ 214 mil</b><span>comissões a repassar</span></div>" +
+          '<div><b>R$ 214 mil</b><span>a repassar</span></div>' +
         "</div>" +
-        '<div style="display:flex;gap:24px;align-items:stretch">' +
-          '<div style="flex:1.35;min-width:0">' +
-            '<div style="font-size:13px;font-weight:600">Vendas por mês (R$ mi)</div>' +
-            '<svg class="linha-graf" viewBox="0 0 100 34" preserveAspectRatio="none" style="height:120px;margin-top:10px" aria-hidden="true"><path class="linha" d="M2 28 20 24 40 26 58 16 78 18 98 6" pathLength="100"/></svg>' +
-            '<div class="linha-mini" style="justify-content:space-between;margin-top:4px"><span>jun</span><span>jul</span><span>ago</span><span>set</span><span>out</span><span>nov</span></div>' +
+        '<div style="display:flex;gap:32px;align-items:stretch">' +
+          '<div style="flex:1.6;min-width:0">' +
+            '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><div style="font-size:13px;font-weight:600">Vendas por mês</div><div style="text-align:right;white-space:nowrap"><span style="font-size:22px;font-weight:700;color:var(--vermelho);font-variant-numeric:tabular-nums">R$ 4,2 mi</span><span class="nota-fina" style="display:block">em novembro</span></div></div>' +
+            '<svg class="linha-graf" viewBox="0 0 100 34" preserveAspectRatio="none" style="height:250px;margin-top:12px" aria-hidden="true">' +
+              '<line x1="0" y1="7" x2="100" y2="7" stroke="#ECE6E1" stroke-width="0.2"/>' +
+              '<line x1="0" y1="16" x2="100" y2="16" stroke="#ECE6E1" stroke-width="0.2"/>' +
+              '<line x1="0" y1="25" x2="100" y2="25" stroke="#ECE6E1" stroke-width="0.2"/>' +
+              '<path class="linha" d="M2 28 20 24 40 26 58 16 78 18 98 6" pathLength="100"/>' +
+              '<circle cx="98" cy="6" r="1.8" fill="#C8102E" stroke="#fff" stroke-width="0.6"/>' +
+            '</svg>' +
+            '<div class="linha-mini" style="justify-content:space-between;margin-top:6px"><span>jun</span><span>jul</span><span>ago</span><span>set</span><span>out</span><span>nov</span></div>' +
           "</div>" +
-          '<div style="flex:1;min-width:0">' +
+          '<div style="flex:1;min-width:0;display:flex;flex-direction:column">' +
             '<div style="font-size:13px;font-weight:600">Vendas por região</div>' +
-            '<div class="graf-v" style="height:120px;gap:12px">' +
-              '<div class="col"><i style="--w:74%"></i><span>Sul</span></div>' +
-              '<div class="col destaque"><i style="--w:88%"></i><span>Litoral</span></div>' +
-              '<div class="col"><i style="--w:52%"></i><span>Centro</span></div>' +
-              '<div class="col"><i style="--w:64%"></i><span>Norte</span></div>' +
+            '<div class="rank">' +
+              '<div class="destaque"><span class="nome">Litoral</span><span class="trilho"><i style="--w:88%"></i></span><span class="val">R$ 1,4 mi</span></div>' +
+              '<div><span class="nome">Sul</span><span class="trilho"><i style="--w:74%"></i></span><span class="val">R$ 1,2 mi</span></div>' +
+              '<div><span class="nome">Norte</span><span class="trilho"><i style="--w:64%"></i></span><span class="val">R$ 0,9 mi</span></div>' +
+              '<div><span class="nome">Centro</span><span class="trilho"><i style="--w:52%"></i></span><span class="val">R$ 0,7 mi</span></div>' +
+            "</div>" +
+            '<div style="margin-top:auto;padding-top:20px">' +
+              '<div class="status-linha"><span>Repasses em dia</span><b>97%</b></div>' +
+              '<div class="status-linha"><span>Próximo lote</span><b>05/12</b></div>' +
             "</div>" +
           "</div>" +
         "</div>" +
-        '<button type="button" style="background:none;border:0;padding:0;margin-top:18px;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--vermelho)" data-go="leads">Ver os leads VIP de hoje →</button>' +
+        '<button type="button" style="background:none;border:0;padding:0;margin-top:24px;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--vermelho)" data-go="leads">Ver os leads VIP de hoje →</button>' +
       "</div>" +
     "</div>" },
 

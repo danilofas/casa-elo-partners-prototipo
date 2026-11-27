@@ -70,33 +70,33 @@ window.CasaEloTELAS = [
   { id: "inicio", kind: "phone", tab: "inicio",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Início", rotuloLista: "4 · Início (meta do mês)", 
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><button class="icone-app" type="button" data-aviso="No aplicativo, abre as notificações do corretor." aria-label="Notificações">' + I.sino + '<i class="ping-dot"></i></button></div>' +
     '<div class="px" style="padding-bottom:14px">' +
-      '<div style="display:flex;align-items:center;gap:12px;margin-top:4px;margin-bottom:16px">' +
+      '<div style="display:flex;align-items:center;gap:12px;margin-top:2px;margin-bottom:12px">' +
         '<div class="avatar">MV</div>' +
-        '<div style="min-width:0"><div class="h4">Olá, Marcos</div><div class="sub">Parceiro <span class="selo-nivel">OURO</span> · Região Sul</div></div>' +
+        '<div style="min-width:0"><div class="h4">Marcos Vieira</div><div class="sub" style="font-size:11px"><b style="color:#8F6620;font-weight:600">OURO</b> · Região Sul</div></div>' +
       "</div>" +
-      '<div class="card" style="display:flex;gap:14px;align-items:center;padding:20px 16px">' +
+      '<div class="card" style="display:flex;gap:16px;align-items:center;padding:16px;margin-bottom:12px">' +
         '<div class="anel-wrap">' +
           '<svg class="anel" viewBox="0 0 42 42" aria-hidden="true"><circle class="fundo" cx="21" cy="21" r="15.9" pathLength="100"/><circle class="prog" cx="21" cy="21" r="15.9" pathLength="100" style="--w:62"/></svg>' +
           '<div class="anel-rotulo"><b>62%</b><span>da meta</span></div>' +
         "</div>" +
         '<div style="min-width:0;flex:1">' +
-          '<div class="sub">Comissão no mês</div>' +
-          '<div class="preco conta" data-para="12400" data-prefixo="R$ " style="font-size:24px">R$ 12.400</div>' +
-          '<div class="sub" style="margin-top:2px">faltam R$ 7.600 para os R$ 20.000</div>' +
+          '<div class="sub" style="font-size:11px">Comissão de novembro</div>' +
+          '<div class="num-hero conta" data-para="12400" data-prefixo="R$ ">R$ 12.400</div>' +
+          '<div class="nota-fina" style="margin-top:3px">meta R$ 20.000</div>' +
         "</div>" +
       "</div>" +
-      '<div class="kpi-linha" style="margin:16px 0 4px">' +
-        '<div><b class="conta" data-para="4200" data-prefixo="R$ ">R$ 4.200</b><span>comissão liberada</span></div>' +
+      '<div class="kpi-linha" style="margin:0 0 0">' +
+        '<div><b class="conta" data-para="4200" data-prefixo="R$ ">R$ 4.200</b><span>liberada</span></div>' +
         '<div><b class="conta" data-para="240">240</b><span>créditos SejaAP</span></div>' +
-        "<div><b>2</b><span>vendas no mês</span></div>" +
+        "<div><b>2</b><span>vendas</span></div>" +
       "</div>" +
-      '<div class="rotulo">Oportunidade do dia</div>' +
+      '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
       '<button class="card click" type="button" data-go="detalhe" style="display:flex;width:100%;text-align:left;align-items:center;gap:12px;padding:14px 16px;margin-bottom:0">' +
         '<div class="ico" style="width:38px;height:38px;border-radius:12px;background:var(--vermelho-claro);color:var(--vermelho);display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></div>' +
-        '<div style="min-width:0;flex:1"><b style="display:block;font-size:12.5px;font-weight:600">Casa em condomínio · redução de 8%</b><small style="font-size:11px;color:var(--tinta-suave)">Boa janela para fechar esta semana.</small></div>' +
+        '<div style="min-width:0;flex:1"><b style="display:block;font-size:12.5px;font-weight:600">Casa em condomínio</b><small style="font-size:11px;color:var(--tinta-suave)">Alphaville · -8%</small></div>' +
         "<span style=\"color:var(--tinta-suave)\">→</span>" +
       "</button>" +
     "</div>" },
@@ -132,7 +132,7 @@ window.CasaEloTELAS = [
   { id: "detalhe", kind: "phone", tab: "vitrine",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Detalhe do imóvel", rotuloLista: "6 · Detalhe do imóvel", 
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: '<div class="appbar" style="padding-bottom:0"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><button class="icone-app" type="button" data-aviso="No aplicativo, volta para a vitrine." aria-label="Voltar">←</button></div>' +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="foto" style="margin-top:8px">Casa em condomínio · Alphaville</div>' +

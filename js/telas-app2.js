@@ -7,7 +7,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "simulador", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Simulador de financiamento", rotuloLista: "7 · Simulador de financiamento",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="h4" style="margin-top:4px">Simulador de financiamento</div>' +
@@ -37,7 +37,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "carteira", kind: "phone", tab: "carteira",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Carteira e repasses", rotuloLista: "8 · Carteira e repasses",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="h4" style="margin-top:4px">Carteira</div>' +
@@ -61,7 +61,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "capacitacao", kind: "phone", tab: "capacitacao",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Capacitação SejaAP", rotuloLista: "9 · Capacitação SejaAP",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:4px">' +
@@ -86,7 +86,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "alertas", kind: "phone", tab: "alertas",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Alertas em tempo real", rotuloLista: "10 · Alertas em tempo real",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="h4" style="margin-top:4px">Alertas</div>' +
@@ -104,7 +104,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "perfil", kind: "phone", tab: "perfil",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Perfil do parceiro", rotuloLista: "11 · Perfil do parceiro",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div style="text-align:center;margin-top:8px">' +
@@ -133,7 +133,7 @@ window.CasaEloTELAS_APP2 = [
   { id: "indica", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Indicar um parceiro", rotuloLista: "12 · Indicar um parceiro",
-    vip: "Gerência &amp; Diretoria<small>Canal VIP direto, sem intermediários</small>",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="h4" style="margin-top:4px">Indicar um parceiro</div>' +
