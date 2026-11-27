@@ -20,7 +20,7 @@ window.CasaEloTELAS = [
   { id: "login", kind: "phone", gate: true, tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Entrar no app", rotuloLista: "2 · Entrar no app (login)", vip: null,
-    html: '<div class="hero" style="flex:none;height:190px;justify-content:center;padding-top:26px">' +
+    html: '<div class="hero" style="flex:none;height:auto;min-height:190px;justify-content:center;padding-top:26px;padding-bottom:42px">' +
       '<div class="arte-curta" style="display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="width:64px;height:64px"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></div>' +
       '<div class="selo">BEM-VINDO DE VOLTA</div>' +
       LOGO() +
@@ -33,10 +33,12 @@ window.CasaEloTELAS = [
         '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><b>(51) 98123-4567</b></div>' +
         '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><b>••••••••</b></div>' +
         '<button class="botao" type="button" data-salvar="Entrando…" data-go="inicio">Entrar</button>' +
-        '<div class="sub" style="text-align:center;margin-top:10px">Esqueceu a senha? <b>Falar com a Gerência</b></div>' +
+        '<div class="sub" style="text-align:center;margin-top:10px">Esqueceu a senha?<br><b>Falar com a Gerência</b></div>' +
       "</div>" +
-      '<button class="card click" type="button" data-go="convite" style="display:flex;width:100%;text-align:left;align-items:center;gap:12px">' +
-        '<div class="lista" style="flex:1"><div style="border:0;padding:0"><div class="ico" style="background:var(--vermelho-claro);color:var(--vermelho)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a2 2 0 0 0 0 4v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M13 5v2m0 3v2m0 3v2" stroke-dasharray="0.1 4"/></svg></div><div class="txt"><b>Recebeu um convite?</b><small>Entrar com o código privado da gerência.</small></div></div></div>' +
+      '<button class="card click" type="button" data-go="convite" style="display:block;width:100%;text-align:left;padding:12px 14px 13px">' +
+        '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a2 2 0 0 0 0 4v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M13 5v2m0 3v2m0 3v2" stroke-dasharray="0.1 4"/></svg></span><span style="color:var(--tinta-suave)">→</span></div>' +
+        '<b style="display:block;font-size:12.5px;font-weight:600">Recebeu um convite?</b>' +
+        '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Entrar com o código privado da gerência.</small>' +
       "</button>" +
     "</div>" },
 
@@ -67,7 +69,7 @@ window.CasaEloTELAS = [
     title: "Início", rotuloLista: "4 · Início (meta do mês)", 
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><button class="icone-app" type="button" data-aviso="No aplicativo, abre as notificações do corretor." aria-label="Notificações">' + I.sino + '<i class="ping-dot"></i></button></div>' +
-    '<div class="px" style="padding-bottom:14px">' +
+    '<div class="px">' +
       '<div style="display:flex;align-items:center;gap:12px;margin-top:2px;margin-bottom:12px">' +
         '<div class="avatar">MV</div>' +
         '<div style="min-width:0"><div class="h4">Marcos Vieira</div><div class="sub" style="font-size:11px"><b style="color:#8F6620;font-weight:600">OURO</b> · Região Sul</div></div>' +
@@ -89,10 +91,10 @@ window.CasaEloTELAS = [
         "<div><b>2</b><span>vendas</span></div>" +
       "</div>" +
       '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
-      '<button class="card click" type="button" data-go="detalhe" style="display:flex;width:100%;text-align:left;align-items:center;gap:12px;padding:14px 16px;margin-bottom:0">' +
-        '<div class="ico" style="width:38px;height:38px;border-radius:12px;background:var(--vermelho-claro);color:var(--vermelho);display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></div>' +
-        '<div style="min-width:0;flex:1"><b style="display:block;font-size:12.5px;font-weight:600">Casa em condomínio</b><small style="font-size:11px;color:var(--tinta-suave)">Alphaville · -8%</small></div>' +
-        "<span style=\"color:var(--tinta-suave)\">→</span>" +
+      '<button class="card click" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-bottom:0">' +
+        '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></span><span style="color:var(--tinta-suave)">→</span></div>' +
+        '<b style="display:block;font-size:12.5px;font-weight:600">Casa em condomínio</b>' +
+        '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Alphaville · -8%</small>' +
       "</button>" +
     "</div>" },
 
@@ -128,22 +130,20 @@ window.CasaEloTELAS = [
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Detalhe do imóvel", rotuloLista: "6 · Detalhe do imóvel", 
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
-    html: '<div class="appbar" style="padding-bottom:0"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><button class="icone-app" type="button" data-aviso="No aplicativo, volta para a vitrine." aria-label="Voltar">←</button></div>' +
-    '<div class="px" style="padding-bottom:14px">' +
+    html: '<div class="appbar" style="justify-content:flex-start;gap:10px"><button class="icone-app" type="button" data-aviso="No aplicativo, volta para a vitrine." aria-label="Voltar">←</button><div class="logo-app">CASA ELO <span>PARTNERS</span></div></div>' +
+    '<div class="px">' +
       '<div class="foto" style="margin-top:8px">Casa em condomínio · Alphaville</div>' +
       '<div style="margin-top:12px"><span class="badge b-verm">EXCLUSIVO</span> <span class="badge b-verde">−8% ESTA SEMANA</span></div>' +
-      '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:8px">' +
-        '<div class="h4" style="min-width:0">Casa em condomínio · 4 suítes</div>' +
-        '<div class="preco" style="white-space:nowrap">R$ 1.850.000</div>' +
-      "</div>" +
+      '<div class="h4" style="margin-top:8px">Casa em condomínio · 4 suítes</div>' +
+      '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:2px"><div class="preco">R$ 1.850.000</div></div>' +
       '<div class="linha-mini" style="justify-content:space-between;margin-top:6px"><span>4 quartos</span><span>5 banheiros</span><span>3 vagas</span><span>320 m²</span></div>' +
       '<div class="card" style="margin-top:14px">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline"><div style="font-size:12.5px;font-weight:600">Histórico de preço · 90 dias</div><span class="badge b-verde">−R$ 160 mil</span></div>' +
         '<svg class="linha-graf" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path class="linha" d="M2 6 22 8 42 9 62 17 80 20 98 24" pathLength="100"/></svg>' +
         '<div class="sub" style="font-size:11px">Caiu R$ 160 mil desde setembro — boa janela de negociação.</div>' +
       "</div>" +
-      '<button class="botao" type="button" data-go="simulador" style="margin-top:2px">Simular financiamento</button>' +
-      '<div style="display:flex;gap:8px;margin-top:8px">' +
+      '<button class="botao" type="button" data-go="simulador" style="margin-top:2px;margin-right:58px;width:calc(100% - 58px)">Simular financiamento</button>' +
+      '<div style="display:flex;gap:8px;margin-top:8px;margin-right:58px">' +
         '<button class="botao ghost" type="button" style="margin-top:0;flex:1" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente.">Compartilhar ficha</button>' +
         '<button class="botao ghost" type="button" style="margin-top:0;flex:0 0 auto" data-aviso="No aplicativo, salva o imóvel nos seus favoritos.">Favorito</button>' +
       "</div>" +

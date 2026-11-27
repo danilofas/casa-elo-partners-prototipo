@@ -2,16 +2,16 @@
   // Raiz = apresentação completa (18 telas). /app/ = só o aplicativo. /web/ = só o painel.
   var todas = window.CasaEloTELAS;
   var caminho = location.pathname;
-  var cfg = { label: "Partners", start: "boasvindas", screens: todas, chip: "v7 · 18 telas" };
+  var cfg = { label: "Partners", start: "boasvindas", screens: todas, chip: "v8 · 18 telas" };
 
   if (/\/app\/?$/.test(caminho) || caminho.indexOf("/app/") !== -1) {
     cfg.screens = todas.filter(function (t) { return t.kind === "phone"; });
     cfg.start = "boasvindas";
-    cfg.chip = "v7 · app do corretor";
+    cfg.chip = "v8 · app do corretor";
   } else if (/\/web\/?$/.test(caminho) || caminho.indexOf("/web/") !== -1) {
     cfg.screens = todas.filter(function (t) { return t.kind === "desk"; });
     cfg.start = "web-login";
-    cfg.chip = "v7 · painel web";
+    cfg.chip = "v8 · painel web";
   }
 
   window.CasaElo.montar(cfg);

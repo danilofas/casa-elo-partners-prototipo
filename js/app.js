@@ -121,8 +121,8 @@
       moldura.innerHTML =
         '<div class="phone">' +
           '<div class="status"><span>9:41</span><span>▮▮▮</span></div>' +
-          '<div class="tela screen-in">' + meta.html + "</div>" +
-          (meta.vip ? '<button class="botao-vip" type="button" data-aviso="No aplicativo, este botão abre direto o WhatsApp da gerência e da diretoria.">' + ICONES.chat + "<span>" + meta.vip + "</span></button>" : "") +
+          '<div class="tela screen-in' + (meta.vip ? " tem-vip" : "") + '">' + meta.html + "</div>" +
+          (meta.vip ? '<button class="botao-vip" type="button" aria-label="Falar com a Gerência e a Diretoria — canal VIP" data-aviso="No aplicativo, esta bolinha abre direto o WhatsApp da gerência e da diretoria.">' + ICONES.chat + "</button>" : "") +
           (meta.gate ? "" : '<nav class="nav-fixa" aria-label="Navegação do aplicativo">' + navHtml + "</nav>") +
         "</div>";
     }
@@ -195,7 +195,7 @@
     document.body.insertAdjacentHTML("beforeend",
       '<div class="estudio">' +
         '<header class="topo-estudio">' +
-          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v7 · 18 telas") + '</span></div>' +
+          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v8 · 18 telas") + '</span></div>' +
           '<div class="grow"></div>' +
           '<div class="nome-tela"></div>' +
           '<button class="btn-icone" type="button" id="ant" aria-label="Tela anterior">←</button>' +

@@ -60,10 +60,11 @@
   .nav-fixa button{background:none;border:0;color:var(--tinta-suave);opacity:1;padding:5px 8px;border-radius:9px;transition:color var(--t-med),transform var(--t-med) var(--ease)}
   .nav-fixa button svg{width:22px;height:22px;display:block}
   .nav-fixa button.on{color:var(--vermelho);transform:translateY(-2px)}
-  .botao-vip{flex:none;margin:0 16px 12px;background:var(--vermelho);color:#fff;border:0;border-radius:14px;padding:11px 14px;font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:9px;box-shadow:0 5px 14px rgba(200,16,46,.22);text-align:left;transition:transform var(--t-fast) var(--ease),box-shadow var(--t-fast)}
-  .botao-vip svg{width:19px;height:19px;flex:none}
-  .botao-vip:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(200,16,46,.28)}
-  .botao-vip small{display:block;font-weight:400;font-size:10.5px;opacity:.85}
+  .botao-vip{position:absolute;right:14px;bottom:70px;width:52px;height:52px;border-radius:99px;background:var(--vermelho);color:#fff;border:3px solid var(--cartao);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(200,16,46,.35);z-index:20;transition:transform var(--t-fast) var(--ease),box-shadow var(--t-fast)}
+  .botao-vip svg{width:22px;height:22px;flex:none}
+  .botao-vip:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 9px 20px rgba(200,16,46,.4)}
+  .botao-vip:active{transform:scale(.95)}
+  .tem-vip .px{padding-bottom:84px}
   .px{padding:0 20px}
   .h4{font-size:15px;font-weight:700;letter-spacing:-.1px}
   .sub{font-size:12px;color:var(--tinta-suave);line-height:1.5}
@@ -110,6 +111,19 @@
   .lista .valor{margin-left:auto;font-weight:700;font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
   .lista .valor.pos{color:var(--verde)}
   .lista .valor.neg{color:var(--vermelho)}
+
+  /* ===== v8 · card com ícone pequeno no topo, texto usando a largura ===== */
+  .item-topo{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px;min-width:0}
+  .ico-topo{width:26px;height:26px;border-radius:8px;background:var(--vermelho-claro);color:var(--vermelho);display:flex;align-items:center;justify-content:center;flex:none}
+  .ico-topo svg{width:14px;height:14px}
+  .ico-topo.neutro{background:var(--fundo);color:var(--tinta-media)}
+  .cartoes{display:flex;flex-direction:column;gap:10px}
+  .cartoes .item{background:var(--cartao);border:1px solid var(--linha);border-radius:16px;padding:12px 14px 13px}
+  .cartoes .item b{display:block;font-size:12.5px;font-weight:600;line-height:1.35}
+  .cartoes .item small{display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45}
+  .cartoes .valor{margin-left:auto;font-weight:700;font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cartoes .valor.pos{color:var(--verde)}
+  .cartoes .valor.neg{color:var(--vermelho)}
 
   /* ===== Aparelho (web) ===== */
   .desk{width:900px;height:640px;background:var(--fundo);border-radius:16px;border:1px solid var(--linha-forte);box-shadow:0 14px 34px rgba(33,27,25,.1);overflow:hidden;display:flex;flex-direction:column;flex:0 0 auto}
