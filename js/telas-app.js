@@ -144,8 +144,8 @@ window.CasaEloTELAS = [
       "</div>" +
       '<button class="botao" type="button" data-go="simulador" style="margin-top:2px;margin-right:58px;width:calc(100% - 58px)">Simular financiamento</button>' +
       '<div style="display:flex;gap:8px;margin-top:8px;margin-right:58px">' +
-        '<button class="botao ghost" type="button" style="margin-top:0;flex:1" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente.">Compartilhar ficha</button>' +
-        '<button class="botao ghost" type="button" style="margin-top:0;flex:0 0 auto" data-aviso="No aplicativo, salva o imóvel nos seus favoritos.">Favorito</button>' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente.">Compartilhar ficha</button>' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:0 0 auto;padding:0 18px" data-aviso="No aplicativo, salva o imóvel nos seus favoritos.">Favorito</button>' +
       "</div>" +
     "</div>" }
 ];

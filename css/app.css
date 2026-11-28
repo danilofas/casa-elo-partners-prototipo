@@ -210,9 +210,10 @@
 
   .passo{display:flex;gap:12px;align-items:flex-start;padding:11px 2px;border-bottom:1px solid var(--linha)}
   .passo:last-child{border-bottom:0}
-  .passo b{width:24px;height:24px;border-radius:99px;background:var(--vermelho-claro);color:var(--vermelho);font-size:12px;display:flex;align-items:center;justify-content:center;flex:none}
-  .passo .txt b{display:block;font-size:12.5px;font-weight:600;color:var(--tinta)}
-  .passo .txt small{font-size:11px;color:var(--tinta-suave);line-height:1.4}
+  .passo > b{width:24px;height:24px;border-radius:99px;background:var(--vermelho-claro);color:var(--vermelho);font-size:12px;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+  .passo .txt{flex:1;min-width:0}
+  .passo .txt b{display:block;font-size:12.5px;font-weight:600;color:var(--tinta);line-height:1.35}
+  .passo .txt small{display:block;font-size:11px;color:var(--tinta-suave);line-height:1.4;margin-top:2px}
 
   .qr{width:96px;height:96px;margin:0 auto 16px;background:#fff;border-radius:14px;padding:8px;border:1px solid var(--linha-forte)}
   .qr svg{width:100%;height:100%;display:block}
@@ -236,7 +237,7 @@
   tr:last-child td{border-bottom:0}
 
   /* ===== v5 · homes enxutas ===== */
-  .num-hero{font-size:30px;font-weight:700;letter-spacing:-.5px;line-height:1.15;font-variant-numeric:tabular-nums}
+  .num-hero{font-size:30px;font-weight:700;letter-spacing:-.5px;line-height:1.3;font-variant-numeric:tabular-nums}
   .nota-fina{font-size:10.5px;color:var(--tinta-suave);font-variant-numeric:tabular-nums}
   .rank{display:flex;flex-direction:column;gap:20px;margin-top:14px}
   .rank > div{display:flex;align-items:center;gap:10px;font-size:12.5px}
