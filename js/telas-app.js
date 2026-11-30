@@ -12,7 +12,7 @@ window.CasaEloTELAS = [
     html: '<div class="hero hero-abertura">' +
       CASA_MIN +
       LOGO() +
-      '<p class="tagline">Imóveis exclusivos, comissão em dia<br>e capacitação SejaAP.</p>' +
+      '<p class="tagline">Imóveis exclusivos, comissão em dia<br>e benefícios para resgatar.</p>' +
       '<button class="botao" type="button" style="background:#fff;color:var(--vermelho);max-width:200px;margin:24px auto 0" data-salvar="Abrindo…" data-go="inicio">Começar agora</button>' +
       '<button type="button" style="background:none;border:0;color:inherit;font-family:inherit;font-size:11px;opacity:.8;margin-top:14px" data-go="convite">Já é parceiro? <b>Entrar com convite</b></button>' +
     "</div>" },
@@ -87,7 +87,7 @@ window.CasaEloTELAS = [
       "</div>" +
       '<div class="kpi-linha" style="margin:0 0 0">' +
         '<div><b class="conta" data-para="4200" data-prefixo="R$ ">R$ 4.200</b><span>liberada</span></div>' +
-        '<div><b class="conta" data-para="240">240</b><span>créditos SejaAP</span></div>' +
+        '<div><b class="conta" data-para="240">240</b><span>pontos de benefícios</span></div>' +
         "<div><b>2</b><span>vendas</span></div>" +
       "</div>" +
       '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
@@ -137,15 +137,10 @@ window.CasaEloTELAS = [
       '<div class="h4" style="margin-top:8px">Casa em condomínio · 4 suítes</div>' +
       '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:2px"><div class="preco">R$ 1.850.000</div></div>' +
       '<div class="linha-mini" style="justify-content:space-between;margin-top:6px"><span>4 quartos</span><span>5 banheiros</span><span>3 vagas</span><span>320 m²</span></div>' +
-      '<div class="card" style="margin-top:14px">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline"><div style="font-size:12.5px;font-weight:600">Histórico de preço · 90 dias</div><span class="badge b-verde">−R$ 160 mil</span></div>' +
-        '<svg class="linha-graf" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path class="linha" d="M2 6 22 8 42 9 62 17 80 20 98 24" pathLength="100"/></svg>' +
-        '<div class="sub" style="font-size:11px">Caiu R$ 160 mil desde setembro — boa janela de negociação.</div>' +
-      "</div>" +
-      '<button class="botao" type="button" data-go="simulador" style="margin-top:2px;margin-right:58px;width:calc(100% - 58px)">Simular financiamento</button>' +
-      '<div style="display:flex;gap:8px;margin-top:8px;margin-right:58px">' +
-        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente.">Compartilhar ficha</button>' +
-        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:0 0 auto;padding:0 18px" data-aviso="No aplicativo, salva o imóvel nos seus favoritos.">Favorito</button>' +
+      '<button class="botao" type="button" data-go="simulador" style="margin-top:16px">Simular financiamento</button>' +
+      '<div style="display:flex;gap:8px;margin-top:8px">' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:7px" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex:none"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>Compartilhar ficha</button>' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:7px" data-aviso="No aplicativo, salva o imóvel nos seus favoritos."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex:none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Favorito</button>' +
       "</div>" +
     "</div>" }
 ];

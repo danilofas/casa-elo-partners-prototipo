@@ -5,7 +5,7 @@
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/></svg>',
     busca: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg>',
     carteira: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18"/><circle cx="16.5" cy="14.7" r="1.1" fill="currentColor" stroke="none"/></svg>',
-    cap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg>',
+    cap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg>',
     sino: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10.5 19.5a2 2 0 0 0 3 0"/></svg>',
     user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>',
     chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H9l-5 4z"/></svg>'
@@ -103,7 +103,7 @@
       { ico: ICONES.home, tela: "inicio", rotulo: "Início" },
       { ico: ICONES.busca, tela: "vitrine", rotulo: "Vitrine" },
       { ico: ICONES.carteira, tela: "carteira", rotulo: "Carteira" },
-      { ico: ICONES.cap, tela: "capacitacao", rotulo: "Capacitação" },
+      { ico: ICONES.cap, tela: "capacitacao", rotulo: "Benefícios" },
       { ico: ICONES.sino, tela: "alertas", rotulo: "Alertas" },
       { ico: ICONES.user, tela: "perfil", rotulo: "Perfil" }
     ];
@@ -195,7 +195,7 @@
     document.body.insertAdjacentHTML("beforeend",
       '<div class="estudio">' +
         '<header class="topo-estudio">' +
-          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v8 · 18 telas") + '</span></div>' +
+          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v10 · 19 telas") + '</span></div>' +
           '<div class="grow"></div>' +
           '<div class="nome-tela"></div>' +
           '<button class="btn-icone" type="button" id="ant" aria-label="Tela anterior">←</button>' +

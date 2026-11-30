@@ -22,15 +22,6 @@ window.CasaEloTELAS_APP2 = [
         '<div><b class="conta" data-para="370" data-prefixo="R$ " data-sufixo=" mil">R$ 370 mil</b><span>entrada 20%</span></div>' +
         '<div><b class="conta" data-para="8930" data-prefixo="R$ ">R$ 8.930</b><span>parcela mensal</span></div>' +
       "</div>" +
-      '<div class="rotulo">Compare entradas</div>' +
-      '<div class="card" style="margin-bottom:8px">' +
-        '<div class="graf-v" style="height:70px">' +
-          '<div class="col"><i style="--w:64%"></i><span>20%</span></div>' +
-          '<div class="col"><i style="--w:52%"></i><span>30%</span></div>' +
-          '<div class="col"><i style="--w:36%"></i><span>50%</span></div>' +
-        "</div>" +
-        '<div class="sub" style="font-size:10.5px;margin-top:8px">Barra menor é parcela menor — entrada maior antecipa o repasse da sua comissão.</div>' +
-      "</div>" +
       '<button class="botao" type="button" data-aviso="No aplicativo, envia a simulação para a liderança no canal VIP e registra a negociação.">Levar a simulação para a liderança</button>' +
     "</div>" },
 
@@ -41,63 +32,111 @@ window.CasaEloTELAS_APP2 = [
     html: APPBAR +
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Carteira</div>' +
-      '<div class="sub">Suas comissões e o calendário de repasses.</div>' +
-      '<div class="card" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
+      '<div class="sub">Seus imóveis, comissões e repasses.</div>' +
+      '<div class="rotulo" style="margin-top:14px">Meus imóveis à venda</div>' +
+      '<div class="cartoes" style="margin-bottom:2px">' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-verde">à venda</span></div><b>Casa 3 dormitórios · Passo da Areia</b><small>R$ 620.000 · na vitrine desde 18 nov</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-neutro">em aprovação</span></div><b>Apartamento 2 dormitórios · Menino Deus</b><small>R$ 450.000 · enviado à gerência em 27 nov</small></div>' +
+      "</div>" +
+      '<button class="botao ghost" type="button" data-go="novo-imovel" style="margin-top:8px">Incluir imóvel da minha carteira</button>' +
+      '<div class="rotulo">Comissões e repasses</div>' +
+      '<div class="card" style="margin-top:6px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
         '<div><div class="sub">Disponível para repasse</div><div class="preco conta" data-para="4200" data-prefixo="R$ " style="font-size:24px">R$ 4.200</div></div>' +
         '<span class="badge b-verm" style="text-align:right">próximo lote<br>05 · dez</span>' +
       "</div>" +
       '<div class="rotulo">Extrato</div>' +
       '<div class="cartoes" style="margin-bottom:0">' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg></span><span class="valor pos">+ R$ 4.200</span></div><b>Comissão · venda Jardim Europa</b><small>27 nov · repasse em 05/12</small></div>' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg></span><span class="valor pos">+ 60 pts</span></div><b>Créditos SejaAP</b><small>21 nov · venda aprovada</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg></span><span class="valor pos">+ 60 pts</span></div><b>Pontos de benefícios</b><small>21 nov · venda aprovada</small></div>' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg></span><span class="valor neg">− R$ 1.000</span></div><b>Adiantamento de comissão</b><small>12 nov · desconta no próximo lote</small></div>' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="valor pos">+ R$ 8.150</span></div><b>Repasse recebido · outubro</b><small>02 nov · em conta</small></div>' +
       "</div>" +
       '<button class="botao ghost" type="button" data-aviso="No aplicativo, abre o mês a mês com todos os repasses já realizados.">Ver todos os repasses</button>' +
     "</div>" },
 
-  { id: "capacitacao", kind: "phone", tab: "capacitacao",
+  { id: "novo-imovel", kind: "phone", tab: "carteira",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Capacitação SejaAP", rotuloLista: "9 · Capacitação SejaAP",
+    title: "Incluir imóvel da carteira", rotuloLista: "9 · Incluir imóvel da carteira",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
-      '<div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:4px">' +
-        '<div><div class="h4">Capacitação SejaAP</div><div class="sub">Seus créditos viram cursos.</div></div>' +
-        '<span class="badge b-verm" style="white-space:nowrap">240 créditos</span>' +
+      '<div class="h4" style="margin-top:4px">Incluir imóvel da carteira</div>' +
+      '<div class="sub">Um imóvel seu para a gerência avaliar e liberar na vitrine.</div>' +
+      '<div class="card" style="margin-top:14px;margin-bottom:0">' +
+        '<div class="campo" style="margin-top:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.2-6.5-10.2a6.5 6.5 0 0 1 13 0C18.5 15.8 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg><b>Endereço do imóvel</b></div>' +
+        '<div style="margin-top:10px"><button class="chip" type="button" data-press aria-pressed="true">Casa</button><button class="chip" type="button" data-press aria-pressed="false">Apartamento</button><button class="chip" type="button" data-press aria-pressed="false">Terreno</button><button class="chip" type="button" data-press aria-pressed="false">Comercial</button></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg><b>Valor pedido · R$ 620.000</b></div>' +
+        '<div class="rotulo" style="margin-top:14px">Fotos do imóvel</div>' +
+        '<div class="tira-fotos" style="margin:0"><div></div><div></div><div></div><div></div></div>' +
+        '<div class="sub" style="font-size:10.5px;margin-top:6px">Até 6 fotos. A gerência organiza o material antes de subir para a vitrine.</div>' +
+      '</div>' +
+      '<button class="botao" type="button" data-salvar="Enviando à gerência…" data-go="carteira" style="margin-top:14px">Enviar para aprovação</button>' +
+      '<div class="sub" style="text-align:center;margin-top:8px">Aprovado? O imóvel fica disponível para venda na vitrine do programa.</div>' +
+    "</div>" },
+
+  { id: "capacitacao", kind: "phone", tab: "capacitacao",
+    origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
+    title: "Benefícios", rotuloLista: "10 · Benefícios (pontos e resgates)",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
+    html: APPBAR +
+    '<div class="px">' +
+      '<div class="h4" style="margin-top:4px">Benefícios</div>' +
+      '<div class="sub">Seus pontos viram resgates com os parceiros do programa.</div>' +
+      '<div class="card" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
+        '<div><div class="sub">Saldo de pontos</div><div class="preco conta" data-para="240" style="font-size:24px">240</div></div>' +
+        '<span class="badge b-verm" style="text-align:right">+60 pontos<br>por venda aprovada</span>' +
       "</div>" +
-      '<div class="card" style="margin-top:14px">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline"><div style="font-size:12.5px;font-weight:600">Trilha: Negociação Avançada</div><b style="font-size:13px" class="conta" data-para="72">72%</b></div>' +
-        '<div class="barra" style="--w:72"><i></i></div>' +
-        '<div class="sub" style="margin-top:8px">6 aulas · destrava com 150 créditos · <b style="color:var(--tinta);font-weight:600">+60 créditos por venda</b></div>' +
-        '<button class="botao" type="button" data-salvar="Abrindo aula…" data-aviso="No aplicativo, abre a próxima aula da trilha em vídeo.">Continuar trilha</button>' +
-      "</div>" +
-      '<div class="rotulo">Próximas trilhas</div>' +
+      '<div class="rotulo">Disponíveis para resgate</div>' +
+      '<button class="card click" type="button" data-aviso="No aplicativo, confirma o resgate com os pontos e o voucher chega no seu e-mail." style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
+        '<div class="foto" style="border-radius:17px 17px 0 0">Curso · Parceiro Academy</div>' +
+        '<div style="padding:12px 14px 14px">' +
+          '<span class="badge b-ouro">120 pontos</span>' +
+          '<div class="h4" style="margin-top:6px;font-size:13.5px">Curso Tráfego Imobiliário</div>' +
+          '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Curso premium do catálogo de parceiros.</small>' +
+        "</div>" +
+      "</button>" +
+      '<button class="card click" type="button" data-aviso="No aplicativo, confirma o resgate com os pontos e a consulta é agendada com a retaguarda." style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
+        '<div class="foto c2" style="border-radius:17px 17px 0 0">Consulta · Retaguarda jurídica</div>' +
+        '<div style="padding:12px 14px 14px">' +
+          '<span class="badge b-ouro">80 pontos</span>' +
+          '<div class="h4" style="margin-top:6px;font-size:13.5px">Consulta jurídica de contratos</div>' +
+          '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Retaguarda jurídica para a sua negociação.</small>' +
+        "</div>" +
+      "</button>" +
+      '<button class="card click" type="button" data-aviso="No aplicativo, confirma o resgate com os pontos e o voucher chega no seu e-mail." style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
+        '<div class="foto" style="border-radius:17px 17px 0 0;background:linear-gradient(135deg,#CDB4A0,#8C6A55)">Curso · Capacitação parceiros</div>' +
+        '<div style="padding:12px 14px 14px">' +
+          '<span class="badge b-ouro">150 pontos</span>' +
+          '<div class="h4" style="margin-top:6px;font-size:13.5px">Curso Negociação Avançada</div>' +
+          '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Do catálogo de capacitação dos parceiros.</small>' +
+        "</div>" +
+      "</button>" +
+      '<div class="rotulo">Seus resgates</div>' +
       '<div class="cartoes" style="margin-bottom:0">' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5.5"/><path d="m8.5 13-2 8 5.5-3 5.5 3-2-8"/></svg></span><span class="badge b-ouro">120 pts</span></div><b>Tráfego Imobiliário · voucher liberado</b><small>Curso premium · suas vendas do mês destravaram</small></div>' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><span class="badge b-neutro">100 pts</span></div><b>Contratos seguros</b><small>Retaguarda jurídica Casa Elo</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg></span><span class="valor neg">− 120 pts</span></div><b>Curso Tráfego Imobiliário</b><small>18 nov · voucher no seu e-mail</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg></span><span class="valor neg">− 80 pts</span></div><b>Consulta jurídica de contratos</b><small>02 nov · agendada com a retaguarda</small></div>' +
       "</div>" +
     "</div>" },
 
   { id: "alertas", kind: "phone", tab: "alertas",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Alertas em tempo real", rotuloLista: "10 · Alertas em tempo real",
+    title: "Alertas em tempo real", rotuloLista: "11 · Alertas em tempo real",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Alertas</div>' +
-      '<div class="sub">Avisos direcionados do time Casa Elo: preço, lançamentos, comissão e SejaAP.</div>' +
+      '<div class="sub">Avisos direcionados do time Casa Elo: preço, lançamentos, comissão e benefícios.</div>' +
       '<div class="cartoes" style="margin-top:14px;margin-bottom:0">' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 14 4-4 4 4 6-7 4 3"/><path d="M3 21h18"/></svg></span><span class="badge b-verde">−8%</span></div><b>Redução de preço</b><small>Casa em condomínio · Alphaville caiu para R$ 1,85 mi.</small></div>' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-verm">novo</span></div><b>Novo lançamento exclusivo</b><small>Apto beira-mar só para parceiros até sexta.</small></div>' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg></span><span class="valor pos">R$ 4.200</span></div><b>Comissão liberada</b><small>Repasse da venda do Jardim Europa.</small></div>' +
-          '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg></span><span class="badge b-verde">+60</span></div><b>Créditos SejaAP</b><small>Você ganhou +60 créditos. Curso premium destravado.</small></div>' +
+          '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg></span><span class="badge b-verde">+60</span></div><b>Pontos de benefícios</b><small>Você ganhou +60 pontos para trocar por benefícios.</small></div>' +
       "</div>" +
     "</div>" },
 
   { id: "perfil", kind: "phone", tab: "perfil",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Perfil do parceiro", rotuloLista: "11 · Perfil do parceiro",
+    title: "Perfil do parceiro", rotuloLista: "12 · Perfil do parceiro",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -118,18 +157,18 @@ window.CasaEloTELAS_APP2 = [
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-2 7.5 5.5-3 5.5 3-2-7.5"/></svg></span></div><b>5 vendas em 2026</b><small>meta anual batida em novembro</small></div>' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span></div><b>Top 10 da região</b><small>em andamento</small></div>' +
       "</div>" +
-      '<div class="sub" style="text-align:center;margin-top:12px">(51) 98123-4567 · CRECI ativo · 240 créditos</div>' +
+      '<div class="sub" style="text-align:center;margin-top:12px">(51) 98123-4567 · CRECI ativo · 240 pontos</div>' +
       '<button class="botao ghost" type="button" data-aviso="No aplicativo, abre a edição dos seus dados cadastrais.">Atualizar meus dados</button>' +
     "</div>" },
 
   { id: "indica", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Indicar um parceiro", rotuloLista: "12 · Indicar um parceiro",
+    title: "Indicar um parceiro", rotuloLista: "13 · Indicar um parceiro",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Indicar um parceiro</div>' +
-      '<div class="sub">A indicação aprovada rende <b style="color:var(--vermelho);font-weight:600">+50 créditos SejaAP</b> para você.</div>' +
+      '<div class="sub">A indicação aprovada rende <b style="color:var(--vermelho);font-weight:600">+50 pontos</b> para você.</div>' +
       '<div class="card" style="margin-top:14px;text-align:center">' +
         '<div class="sub">SEU CÓDIGO DE PARCEIRO</div>' +
         '<div style="font-size:21px;font-weight:700;letter-spacing:1px;margin-top:4px" class="conta">MV-2481</div>' +

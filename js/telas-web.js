@@ -24,7 +24,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "web-login", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Entrada do painel", rotuloLista: "13 · Entrada do painel (login web)", vip: null,
+    title: "Entrada do painel", rotuloLista: "14 · Entrada do painel (login web)", vip: null,
     html: '<div class="entrada">' +
       '<div class="entrada-esq">' +
         '<div class="selo" style="display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:4px 12px;font-size:9.5px;font-weight:600;letter-spacing:1.6px;margin-bottom:12px;align-self:flex-start">PAINEL DA LIDERANÇA</div>' +
@@ -48,7 +48,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "visao", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Visão geral", rotuloLista: "14 · Visão geral", vip: null,
+    title: "Visão geral", rotuloLista: "15 · Visão geral", vip: null,
     html: '<div class="corpo">' +
       menuWeb("visao") +
       '<div class="conteudo">' +
@@ -87,7 +87,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "parceiros", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Corretores parceiros", rotuloLista: "15 · Corretores parceiros", vip: null,
+    title: "Corretores parceiros", rotuloLista: "16 · Corretores parceiros", vip: null,
     html: '<div class="corpo">' +
       menuWeb("parceiros") +
       '<div class="conteudo">' +
@@ -106,7 +106,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "leads", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Leads VIP", rotuloLista: "16 · Leads VIP", vip: null,
+    title: "Leads VIP", rotuloLista: "17 · Leads VIP", vip: null,
     html: '<div class="corpo">' +
       menuWeb("leads") +
       '<div class="conteudo">' +
@@ -128,7 +128,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "comissoes", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Comissões e repasses", rotuloLista: "17 · Comissões e repasses", vip: null,
+    title: "Comissões e repasses", rotuloLista: "18 · Comissões e repasses", vip: null,
     html: '<div class="corpo">' +
       menuWeb("comissoes") +
       '<div class="conteudo">' +
@@ -151,7 +151,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "sejaap", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "SejaAP · créditos", rotuloLista: "18 · SejaAP · créditos", vip: null,
+    title: "SejaAP · créditos", rotuloLista: "19 · SejaAP · créditos", vip: null,
     html: '<div class="corpo">' +
       menuWeb("sejaap") +
       '<div class="conteudo">' +
