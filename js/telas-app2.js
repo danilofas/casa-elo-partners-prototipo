@@ -178,7 +178,7 @@ window.CasaEloTELAS_APP2 = [
       '<div class="card" style="margin-bottom:0">' +
         '<div class="passo"><b>1</b><div class="txt"><b>Compartilhe seu código</b><small>com o corretor que quer entrar no programa.</small></div></div>' +
         '<div class="passo"><b>2</b><div class="txt"><b>A gerência avalia o candidato</b><small>em até 48 horas.</small></div></div>' +
-        '<div class="passo"><b>3</b><div class="txt"><b>Aprovado? Créditos caem na sua conta</b><small>e você acompanha tudo por aqui.</small></div></div>' +
+        '<div class="passo"><b>3</b><div class="txt"><b>Aprovado? Pontos caem na sua conta</b><small>e você acompanha tudo por aqui.</small></div></div>' +
       "</div>" +
       '<div class="sub" style="text-align:center;margin-top:12px">2 indicações em análise — Rafael S. e Camila T.</div>' +
     "</div>" }

@@ -9,7 +9,7 @@
       { id: "leads", rotulo: "Leads VIP" },
       { aviso: "No aplicativo final, este módulo mostra os imóveis e exclusividades da vitrine sincronizada.", rotulo: "Imóveis & exclusividades" },
       { id: "comissoes", rotulo: "Comissões e repasses" },
-      { id: "sejaap", rotulo: "SejaAP · créditos" }
+      { id: "sejaap", rotulo: "Benefícios · pontos" }
     ];
     return '<div class="menu" role="navigation" aria-label="Menu do painel">' +
       '<div class="menu-marca">CASA ELO <span>PARTNERS</span></div>' +
@@ -151,24 +151,32 @@ window.CasaEloTELAS_WEB = [
 
   { id: "sejaap", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "SejaAP · créditos", rotuloLista: "19 · SejaAP · créditos", vip: null,
+    title: "Benefícios · pontos", rotuloLista: "19 · Benefícios · pontos", vip: null,
     html: '<div class="corpo">' +
       menuWeb("sejaap") +
       '<div class="conteudo">' +
-        '<div class="h4" style="font-size:17px">SejaAP · capacitação como recompensa</div>' +
-        '<div class="sub">Cada venda destrava créditos que viram cursos e vouchers.</div>' +
+        '<div class="h4" style="font-size:17px">Benefícios · pontos como recompensa</div>' +
+        '<div class="sub">Cada venda aprovada rende pontos que o corretor troca por benefícios.</div>' +
         '<div class="kpi-linha" style="margin:18px 0 20px">' +
-          "<div><b class=\"conta\" data-para=\"2640\">2.640</b><span>créditos distribuídos</span></div>" +
-          "<div><b class=\"conta\" data-para=\"142\">142</b><span>aulas concluídas</span></div>" +
-          "<div><b class=\"conta\" data-para=\"31\">31</b><span>vouchers liberados</span></div>" +
+          "<div><b class=\"conta\" data-para=\"2640\">2.640</b><span>pontos distribuídos</span></div>" +
+          "<div><b class=\"conta\" data-para=\"3\">3</b><span>benefícios no catálogo</span></div>" +
+          "<div><b class=\"conta\" data-para=\"31\">31</b><span>resgates realizados</span></div>" +
         "</div>" +
+        '<div class="rotulo">Catálogo de benefícios · disponíveis para resgate no app</div>' +
         '<table>' +
-          '<tr><th>Trilha</th><th>Créditos</th><th>Conclusão</th></tr>' +
-          '<tr><td><b style="font-weight:600">Negociação Avançada</b></td><td>150</td><td><span class="mini-barra" style="--w:72"><i></i></span>72%</td></tr>' +
-          '<tr><td><b style="font-weight:600">Tráfego Imobiliário</b></td><td>120</td><td><span class="mini-barra" style="--w:58"><i></i></span>58%</td></tr>' +
-          '<tr><td><b style="font-weight:600">Contratos seguros</b></td><td>100</td><td><span class="mini-barra" style="--w:34"><i></i></span>34%</td></tr>' +
+          '<tr><th>Benefício</th><th>Parceiro / tipo</th><th>Pontos</th><th>Status</th></tr>' +
+          '<tr><td><b style="font-weight:600">Curso Tráfego Imobiliário</b></td><td>Curso · Parceiro Academy</td><td>120</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
+          '<tr><td><b style="font-weight:600">Consulta jurídica de contratos</b></td><td>Consulta · Retaguarda jurídica</td><td>80</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
+          '<tr><td><b style="font-weight:600">Curso Negociação Avançada</b></td><td>Curso · Capacitação parceiros</td><td>150</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
         "</table>" +
-        '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--vermelho);flex:none"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg><span><b style="color:var(--tinta);font-weight:600">Destaque do mês:</b> 12 parceiros concluíram a trilha de Negociação Avançada com as vendas de novembro.</span></div>' +
+        '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--vermelho);flex:none"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg><span><b style="color:var(--tinta);font-weight:600">Catálogo flexível:</b> qualquer parceiro ou tipo de benefício pode ser cadastrado e aparece no app para resgate.</span></div>' +
+        '<div class="rotulo" style="margin-top:20px">Resgates feitos pelos parceiros</div>' +
+        '<table>' +
+          '<tr><th>Corretor</th><th>Benefício</th><th>Pontos</th><th>Data</th><th>Status</th></tr>' +
+          '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Tráfego Imobiliário</td><td>− 120</td><td>18/11</td><td><span class="badge b-ouro">Voucher enviado</span></td></tr>' +
+          '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Consulta jurídica de contratos</td><td>− 80</td><td>02/11</td><td><span class="badge b-verde">Agendado</span></td></tr>' +
+          '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Negociação Avançada</td><td>− 150</td><td>26/10</td><td><span class="badge b-verde">Concluído</span></td></tr>' +
+        "</table>" +
       "</div>" +
     "</div>" }
 ];
