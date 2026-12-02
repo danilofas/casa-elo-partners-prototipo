@@ -117,8 +117,8 @@ window.CasaEloTELAS = [
         '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="oportunidade">+ Abrir oportunidade</button>' +
       "</div>" +
       '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
-      '<button class="card click" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-bottom:0">' +
-        '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></span><span style="color:var(--tinta-suave)">→</span></div>' +
+      '<button class="card click destaque" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-bottom:0">' +
+        '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></span><span style="color:var(--vermelho);font-weight:700">→</span></div>' +
         '<b style="display:block;font-size:12.5px;font-weight:600">Casa em condomínio</b>' +
         '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Alphaville · -8%</small>' +
       "</button>" +
@@ -174,7 +174,7 @@ window.CasaEloTELAS = [
       '<div class="h4" style="margin-top:8px">Casa em condomínio · 4 suítes</div>' +
       '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:2px"><div class="preco">R$ 1.850.000</div></div>' +
       '<div class="linha-mini" style="justify-content:space-between;margin-top:6px"><span>4 quartos</span><span>5 banheiros</span><span>3 vagas</span><span>320 m²</span></div>' +
-      '<button class="botao" type="button" data-go="simulador" style="margin-top:16px">Simular financiamento</button>' +
+      '<button class="botao" type="button" data-go="financiamento" style="margin-top:16px">Financiamento com correspondente</button>' +
       '<div style="display:flex;gap:8px;margin-top:8px">' +
         '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:7px" data-aviso="No aplicativo, envia a ficha completa do imóvel para o seu cliente."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex:none"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>Compartilhar ficha</button>' +
         '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:7px" data-aviso="No aplicativo, salva o imóvel nos seus favoritos."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex:none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Favorito</button>' +

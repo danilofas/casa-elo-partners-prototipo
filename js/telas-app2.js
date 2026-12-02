@@ -4,59 +4,72 @@
 
 window.CasaEloTELAS_APP2 = [
 
-  { id: "simulador", kind: "phone", tab: null,
+  { id: "financiamento", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Simulador de financiamento", rotuloLista: "8 · Simulador de financiamento",
+    title: "Financiamento · correspondente", rotuloLista: "8 · Financiamento (correspondente bancário)",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
-      '<div class="h4" style="margin-top:4px">Simulador de financiamento</div>' +
-      '<div class="sub">Mostre entrada e parcelas ao cliente na hora.</div>' +
-      '<div class="card" style="margin-top:14px">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="sub">Valor do imóvel</span><span class="preco">R$ 1.850.000</span></div>' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:12px"><span class="sub">Entrada</span><b style="font-size:13px">20% — arraste para ajustar</b></div>' +
-        '<div class="barra" style="--w:20;margin-top:6px;height:10px"><i style="position:relative"></i></div>' +
-        '<div class="sub" style="font-size:10.5px;margin-top:4px">Prazo: 360 meses · taxa 10,5% a.a.</div>' +
-      "</div>" +
-      '<div class="kpi-linha" style="margin:4px 0 16px">' +
-        '<div><b class="conta" data-para="370" data-prefixo="R$ " data-sufixo=" mil">R$ 370 mil</b><span>entrada 20%</span></div>' +
-        '<div><b class="conta" data-para="8930" data-prefixo="R$ ">R$ 8.930</b><span>parcela mensal</span></div>' +
-      "</div>" +
-      '<button class="botao" type="button" data-aviso="No aplicativo, envia a simulação para a liderança no canal VIP e registra a negociação.">Levar a simulação para a liderança</button>' +
+      '<div class="h4" style="margin-top:4px">Financiamento do imóvel</div>' +
+      '<div class="sub">Preencha os dados do cliente — o correspondente bancário parceiro da Casa Elo faz a análise de crédito e entra em contato direto com ele.</div>' +
+      '<div class="card" style="margin-top:14px;margin-bottom:0">' +
+        '<div class="campo" style="margin-top:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><b>Nome do cliente · ex.: Ana e Paulo Souza</b></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><b>Telefone do cliente · (51) 9 8123-4567</b></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg><b>Imóvel de interesse · Casa em condomínio · Alphaville</b></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg><b>Valor do imóvel · R$ 1.850.000</b></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><b>Entrada estimada · R$ 370 mil (20%)</b></div>' +
+        '<div class="rotulo" style="margin-top:14px">Melhor período para contato</div>' +
+        '<div style="margin-top:6px"><button class="chip" type="button" data-press aria-pressed="true">Manhã</button><button class="chip" type="button" data-press aria-pressed="false">Tarde</button><button class="chip" type="button" data-press aria-pressed="false">Noite</button></div>' +
+        '<div class="sub" style="font-size:10.5px;margin-top:8px">O correspondente parceiro fala com o seu cliente — os dados dele não são expostos a ninguém da concorrência.</div>' +
+      '</div>' +
+      '<button class="botao" type="button" data-salvar="Enviando ao correspondente…" data-go="detalhe" style="margin-top:14px">Enviar ao correspondente parceiro</button>' +
+      '<div class="sub" style="text-align:center;margin-top:8px">A parceria com o correspondente bancário está sendo fechada — cada envio fica registrado com a gerência.</div>' +
     "</div>" },
 
-  { id: "carteira", kind: "phone", tab: "carteira",
+  { id: "imoveis", kind: "phone", tab: "carteira",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Carteira e repasses", rotuloLista: "9 · Carteira e repasses",
+    title: "Meus imóveis", rotuloLista: "9 · Meus imóveis (carteira)",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
-      '<div class="h4" style="margin-top:4px">Carteira</div>' +
-      '<div class="sub">Seus imóveis, comissões e repasses.</div>' +
-      '<div class="rotulo" style="margin-top:14px">Meus imóveis à venda</div>' +
+      '<div class="abas"><button type="button" aria-pressed="true">Meus imóveis</button><button type="button" data-go="financeiro" aria-pressed="false">Financeiro</button></div>' +
+      '<div class="h4" style="margin-top:12px">Meus imóveis</div>' +
+      '<div class="sub">Somente o seu portfólio — o financeiro fica na aba ao lado.</div>' +
+      '<div class="rotulo" style="margin-top:14px">Portfólio</div>' +
       '<div class="cartoes" style="margin-bottom:2px">' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-verde">à venda</span></div><b>Casa 3 dormitórios · Passo da Areia</b><small>R$ 620.000 · na vitrine desde 18 nov</small></div>' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-neutro">em aprovação</span></div><b>Apartamento 2 dormitórios · Menino Deus</b><small>R$ 450.000 · enviado à gerência em 27 nov</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-ouro">vendido</span></div><b>Casa · Jardim Europa</b><small>R$ 1.120.000 · venda aprovada em 27 nov</small></div>' +
       "</div>" +
-      '<button class="botao ghost" type="button" data-go="novo-imovel" style="margin-top:8px">Incluir imóvel da minha carteira</button>' +
-      '<div class="rotulo">Comissões e repasses</div>' +
-      '<div class="card" style="margin-top:6px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
-        '<div><div class="sub">Disponível para repasse</div><div class="preco conta" data-para="4200" data-prefixo="R$ " style="font-size:24px">R$ 4.200</div></div>' +
-        '<span class="badge b-verm" style="text-align:right">próximo lote<br>05 · dez</span>' +
+      '<button class="botao" type="button" data-go="novo-imovel" style="margin-top:10px">Incluir imóvel da minha carteira</button>' +
+      '<div class="sub" style="text-align:center;margin-top:8px">A gerência avalia e libera o imóvel na vitrine do programa.</div>' +
+    "</div>" },
+
+  { id: "financeiro", kind: "phone", tab: "carteira",
+    origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
+    title: "Financeiro", rotuloLista: "10 · Financeiro (comissões)",
+    vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
+    html: APPBAR +
+    '<div class="px">' +
+      '<div class="abas"><button type="button" data-go="imoveis" aria-pressed="false">Meus imóveis</button><button type="button" aria-pressed="true">Financeiro</button></div>' +
+      '<div class="h4" style="margin-top:12px">Financeiro</div>' +
+      '<div class="sub">Total de comissões geradas e o extrato de cada uma.</div>' +
+      '<div class="card destaque" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
+        '<div><div class="sub">Comissões geradas</div><div class="preco conta" data-para="12350" data-prefixo="R$ " style="font-size:24px">R$ 12.350</div></div>' +
+        '<span class="badge b-verm" style="text-align:right">2 vendas<br>aprovadas</span>' +
       "</div>" +
-      '<div class="rotulo">Extrato</div>' +
+      '<div class="rotulo">Extrato de comissões</div>' +
       '<div class="cartoes" style="margin-bottom:0">' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg></span><span class="valor pos">+ R$ 4.200</span></div><b>Comissão · venda Jardim Europa</b><small>27 nov · repasse em 05/12</small></div>' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8v4.4c0 1.3 2.6 2.6 5.5 2.6s5.5-1.3 5.5-2.6v-4.4"/></svg></span><span class="valor pos">+ 60 pts</span></div><b>Pontos de benefícios</b><small>21 nov · venda aprovada</small></div>' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg></span><span class="valor neg">− R$ 1.000</span></div><b>Adiantamento de comissão</b><small>12 nov · desconta no próximo lote</small></div>' +
-        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="valor pos">+ R$ 8.150</span></div><b>Repasse recebido · outubro</b><small>02 nov · em conta</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg></span><span class="valor pos">+ R$ 4.200</span></div><b>Comissão · venda Jardim Europa</b><small>27 nov · liberada para pagamento</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg></span><span class="valor pos">+ R$ 8.150</span></div><b>Comissão · venda Centro</b><small>02 nov · paga em conta</small></div>' +
+        '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg></span><span class="valor neg">− R$ 1.000</span></div><b>Adiantamento de comissão</b><small>12 nov · desconta na próxima comissão</small></div>' +
       "</div>" +
-      '<button class="botao ghost" type="button" data-aviso="No aplicativo, abre o mês a mês com todos os repasses já realizados.">Ver todos os repasses</button>' +
+      '<button class="botao ghost" type="button" data-aviso="No aplicativo, abre o extrato completo com todas as comissões e adiantamentos.">Ver extrato completo</button>' +
     "</div>" },
 
   { id: "novo-imovel", kind: "phone", tab: "carteira",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Incluir imóvel da carteira", rotuloLista: "10 · Incluir imóvel da carteira",
+    title: "Incluir imóvel da carteira", rotuloLista: "11 · Incluir imóvel da carteira",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -73,19 +86,19 @@ window.CasaEloTELAS_APP2 = [
         '<div style="margin-top:6px"><button class="chip" type="button" data-press aria-pressed="true">Oculto · só eu vejo</button><button class="chip" type="button" data-press aria-pressed="false">Visível a outros parceiros</button></div>' +
         '<div class="sub" style="font-size:10.5px;margin-top:6px">Visível? O imóvel aparece na vitrine com a etiqueta <b>imóvel de parceiro</b>, e você decide isso a qualquer momento.</div>' +
       '</div>' +
-      '<button class="botao" type="button" data-salvar="Enviando à gerência…" data-go="carteira" style="margin-top:14px">Enviar para aprovação</button>' +
+      '<button class="botao" type="button" data-salvar="Enviando à gerência…" data-go="imoveis" style="margin-top:14px">Enviar para aprovação</button>' +
       '<div class="sub" style="text-align:center;margin-top:8px">Aprovado? O imóvel fica disponível para venda na vitrine do programa.</div>' +
     "</div>" },
 
   { id: "capacitacao", kind: "phone", tab: "capacitacao",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Benefícios", rotuloLista: "11 · Benefícios (pontos e resgates)",
+    title: "Benefícios", rotuloLista: "12 · Benefícios (pontos e resgates)",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Benefícios</div>' +
       '<div class="sub">Seus pontos viram resgates com os parceiros do programa.</div>' +
-      '<div class="card" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
+      '<div class="card destaque" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">' +
         '<div><div class="sub">Saldo de pontos</div><div class="preco conta" data-para="240" style="font-size:24px">240</div></div>' +
         '<span class="badge b-verm" style="text-align:right">+60 pontos<br>por venda aprovada</span>' +
       "</div>" +
@@ -123,7 +136,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "alertas", kind: "phone", tab: "alertas",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Alertas em tempo real", rotuloLista: "12 · Alertas em tempo real",
+    title: "Alertas em tempo real", rotuloLista: "13 · Alertas em tempo real",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -141,7 +154,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "perfil", kind: "phone", tab: "perfil",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Perfil do parceiro", rotuloLista: "13 · Perfil do parceiro",
+    title: "Perfil do parceiro", rotuloLista: "14 · Perfil do parceiro",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -175,7 +188,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "indica", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Indicar um parceiro", rotuloLista: "14 · Indicar um parceiro",
+    title: "Indicar um parceiro", rotuloLista: "15 · Indicar um parceiro",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -192,17 +205,17 @@ window.CasaEloTELAS_APP2 = [
         '<div class="passo"><b>2</b><div class="txt"><b>A gerência avalia o candidato</b><small>em até 48 horas.</small></div></div>' +
         '<div class="passo"><b>3</b><div class="txt"><b>Aprovado? Pontos caem na sua conta</b><small>e você acompanha tudo por aqui.</small></div></div>' +
       "</div>" +
-      '<button class="card click" type="button" data-go="aluguel" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-top:14px">' +
-        '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span style="color:var(--tinta-suave)">→</span></div>' +
-        '<b style="display:block;font-size:12.5px;font-weight:600">Tem um imóvel para alugar?</b>' +
-        '<small style="display:block;font-size:11px;color:var(--tinta-suave);margin-top:2px;line-height:1.45">Indique na tela "Imóvel para aluguel" e ganhe +40 pontos quando a indicação fechar.</small>' +
+      '<button class="card click card-cta" type="button" data-go="aluguel" style="display:block;width:100%;text-align:left;padding:14px 16px 15px;margin-top:14px">' +
+        '<div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span style="color:rgba(255,255,255,.9);font-weight:700">→</span></div>' +
+        '<b style="display:block;font-size:12.5px;font-weight:700">Tem um imóvel para alugar?</b>' +
+        '<small style="display:block;font-size:11px;margin-top:2px;line-height:1.45">Indique na tela "Imóvel para aluguel" e ganhe <b style="font-weight:700">+40 pontos</b> quando a indicação fechar.</small>' +
       "</button>" +
       '<div class="sub" style="text-align:center;margin-top:12px">2 indicações em análise — Rafael S. e Camila T.</div>' +
       "</div>" },
 
       { id: "aluguel", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Indicar imóvel para aluguel", rotuloLista: "15 · Indicar imóvel para aluguel",
+    title: "Indicar imóvel para aluguel", rotuloLista: "16 · Indicar imóvel para aluguel",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -223,7 +236,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "oportunidade", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Abrir oportunidade de negócio", rotuloLista: "16 · Abrir oportunidade de negócio",
+    title: "Abrir oportunidade de negócio", rotuloLista: "17 · Abrir oportunidade de negócio",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -242,7 +255,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "revisao", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Revisão de 45 dias", rotuloLista: "17 · Revisão de 45 dias",
+    title: "Revisão de 45 dias", rotuloLista: "18 · Revisão de 45 dias",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +
@@ -251,7 +264,7 @@ window.CasaEloTELAS_APP2 = [
       '<div class="card" style="margin-top:14px">' +
         '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><b style="font-size:13px">Casa 3 dormitórios · Passo da Areia</b><span class="badge b-ouro">vence 05/12</span></div>' +
         '<div class="sub" style="margin-top:4px">Ainda está disponível para venda?</div>' +
-        '<button class="botao" type="button" data-salvar="Renovando por 45 dias…" data-go="carteira" style="margin-top:10px">Sim, renovar 45 dias</button>' +
+        '<button class="botao" type="button" data-salvar="Renovando por 45 dias…" data-go="imoveis" style="margin-top:10px">Sim, renovar 45 dias</button>' +
         '<button class="botao ghost" type="button" data-aviso="No aplicativo, abre a escolha do motivo e o imóvel sai da sua carteira com o registro da data." style="margin-top:8px">Não está mais</button>' +
       '</div>' +
       '<div class="card" style="margin-bottom:0">' +
@@ -268,7 +281,7 @@ window.CasaEloTELAS_APP2 = [
 
   { id: "politica", kind: "phone", tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Política de uso e privacidade", rotuloLista: "18 · Política de uso e privacidade",
+    title: "Política de uso e privacidade", rotuloLista: "19 · Política de uso e privacidade",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: APPBAR +
     '<div class="px">' +

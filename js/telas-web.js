@@ -31,7 +31,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "web-login", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Entrada do painel", rotuloLista: "19 · Entrada do painel (login web)", vip: null,
+    title: "Entrada do painel", rotuloLista: "20 · Entrada do painel (login web)", vip: null,
     html: '<div class="entrada">' +
       '<div class="entrada-esq">' +
         '<div class="selo" style="display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:4px 12px;font-size:9.5px;font-weight:600;letter-spacing:1.6px;margin-bottom:12px;align-self:flex-start">PAINEL DA LIDERANÇA</div>' +
@@ -55,7 +55,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "visao", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Visão geral", rotuloLista: "20 · Visão geral", vip: null,
+    title: "Visão geral", rotuloLista: "21 · Visão geral", vip: null,
     html: '<div class="corpo">' +
       menuWeb("visao") +
       '<div class="conteudo">' +
@@ -63,7 +63,7 @@ window.CasaEloTELAS_WEB = [
         '<div class="sub" style="margin-top:10px">38 parceiros ativos · 24 leads VIP hoje</div>' +
         '<div style="display:flex;gap:46px;align-items:stretch;margin-top:30px">' +
           '<div style="flex:1.6;min-width:0">' +
-            '<div style="font-size:13px;font-weight:600">Vendas por mês</div>' +
+            '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><div style="font-size:13px;font-weight:600">Vendas por mês</div><div class="filtro" style="margin-bottom:0"><button class="chip" type="button" data-press aria-pressed="true">Mês atual</button><button class="chip" type="button" data-press aria-pressed="false">6 meses</button><button class="chip" type="button" data-press aria-pressed="false">2026</button></div></div>' +
             '<div style="margin-top:12px;display:flex;align-items:baseline;gap:10px"><span style="font-size:30px;font-weight:700;color:var(--vermelho);letter-spacing:-.5px;font-variant-numeric:tabular-nums">R$ 4,2 mi</span><span class="sub">em novembro</span></div>' +
             '<svg class="linha-graf" viewBox="0 0 100 34" preserveAspectRatio="none" style="height:252px;margin-top:20px" aria-hidden="true">' +
               '<line x1="0" y1="7" x2="100" y2="7" stroke="#ECE6E1" stroke-width="0.2"/>' +
@@ -75,16 +75,12 @@ window.CasaEloTELAS_WEB = [
             '<div class="linha-mini" style="justify-content:space-between;margin-top:10px"><span>jun</span><span>jul</span><span>ago</span><span>set</span><span>out</span><span>nov</span></div>' +
           "</div>" +
           '<div style="flex:1;min-width:0;display:flex;flex-direction:column">' +
-            '<div style="font-size:13px;font-weight:600">Vendas por região</div>' +
+            '<div style="font-size:13px;font-weight:600">Vendas por cidade</div>' +
             '<div class="rank" style="margin-top:20px">' +
-              '<div class="destaque"><span class="nome">Litoral</span><span class="trilho"><i style="--w:88%"></i></span><span class="val">R$ 1,4 mi</span></div>' +
-              '<div><span class="nome">Sul</span><span class="trilho"><i style="--w:74%"></i></span><span class="val">R$ 1,2 mi</span></div>' +
-              '<div><span class="nome">Norte</span><span class="trilho"><i style="--w:64%"></i></span><span class="val">R$ 0,9 mi</span></div>' +
-              '<div><span class="nome">Centro</span><span class="trilho"><i style="--w:52%"></i></span><span class="val">R$ 0,7 mi</span></div>' +
-            "</div>" +
-            '<div style="margin-top:auto;padding-top:22px;border-top:1px solid var(--linha);margin-right:4px">' +
-              '<div class="status-linha"><span>Repasses em dia</span><b>97%</b></div>' +
-              '<div class="status-linha"><span>Próximo lote</span><b>05/12</b></div>' +
+              '<div class="destaque"><span class="nome">Porto Alegre</span><span class="trilho"><i style="--w:88%"></i></span><span class="val">R$ 1,4 mi</span></div>' +
+              '<div><span class="nome">Caxias do Sul</span><span class="trilho"><i style="--w:74%"></i></span><span class="val">R$ 1,2 mi</span></div>' +
+              '<div><span class="nome">Canoas</span><span class="trilho"><i style="--w:64%"></i></span><span class="val">R$ 0,9 mi</span></div>' +
+              '<div><span class="nome">Pelotas</span><span class="trilho"><i style="--w:52%"></i></span><span class="val">R$ 0,7 mi</span></div>' +
             "</div>" +
           "</div>" +
         "</div>" +
@@ -94,26 +90,27 @@ window.CasaEloTELAS_WEB = [
 
   { id: "parceiros", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Corretores parceiros", rotuloLista: "21 · Corretores parceiros", vip: null,
+    title: "Corretores parceiros", rotuloLista: "22 · Corretores parceiros", vip: null,
     html: '<div class="corpo">' +
       menuWeb("parceiros") +
       '<div class="conteudo">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div><div class="h4" style="font-size:17px">Corretores parceiros</div><div class="sub">38 ativos · 12 em capacitação · 4 em análise</div></div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o formulário para convidar um novo parceiro.">+ Convidar parceiro</button></div>' +
-        '<div class="filtro" style="margin-top:16px"><button class="chip" type="button" data-press aria-pressed="true">Todos</button><button class="chip" type="button" data-press aria-pressed="false">Ativos</button><button class="chip" type="button" data-press aria-pressed="false">Em capacitação</button><button class="chip" type="button" data-press aria-pressed="false">Em análise</button></div>' +
+        '<div style="display:flex;gap:10px;margin-top:16px;align-items:flex-start"><div class="campo-web" style="flex:1;max-width:340px;margin-top:0"><span>Buscar por nome, cidade ou CRECI</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:15px;height:15px;flex:none"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg></div></div>' +
+        '<div class="filtro" style="margin-top:12px"><button class="chip" type="button" data-press aria-pressed="true">Todos</button><button class="chip" type="button" data-press aria-pressed="false">Ativos</button><button class="chip" type="button" data-press aria-pressed="false">Ouro</button><button class="chip" type="button" data-press aria-pressed="false">Prata</button><button class="chip" type="button" data-press aria-pressed="false">Bronze</button><button class="chip" type="button" data-press aria-pressed="false">Em análise</button></div>' +
         '<table>' +
-          '<tr><th>Parceiro</th><th>Região</th><th>Vendas no mês</th><th>Status</th></tr>' +
-          '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Zona Sul</td><td>2 · R$ 2,8 mi</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Litoral</td><td>1 · R$ 980 mil</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Rafael Nunes</b></td><td>Centro</td><td>—</td><td><span class="badge b-ouro">Em capacitação</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Camila Torres</b></td><td>Norte</td><td>—</td><td><span class="badge b-neutro">Em análise</span></td></tr>' +
+          '<tr><th>Parceiro</th><th>Categoria</th><th>Vendas totais</th><th>Status</th></tr>' +
+          '<tr data-go="web-corretor"><td><b style="font-weight:600">Marcos Vieira</b></td><td><span class="badge b-ouro">Ouro</span></td><td>5 · R$ 6,2 mi</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
+          '<tr data-go="web-corretor"><td><b style="font-weight:600">Juliana Prado</b></td><td><span class="badge b-prata">Prata</span></td><td>3 · R$ 2,1 mi</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
+          '<tr data-go="web-corretor"><td><b style="font-weight:600">Rafael Nunes</b></td><td><span class="badge b-bronze">Bronze</span></td><td>1 · R$ 480 mil</td><td><span class="badge b-ouro">Em capacitação</span></td></tr>' +
+          '<tr data-go="web-corretor"><td><b style="font-weight:600">Camila Torres</b></td><td><span class="badge b-bronze">Bronze</span></td><td>—</td><td><span class="badge b-neutro">Em análise</span></td></tr>' +
         "</table>" +
-        '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--ouro);flex:none"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0z"/><path d="M6 6H3.5a1 1 0 0 0-1 1.2c.3 1.6 1.4 3.3 3.6 3.8M18 6h2.5a1 1 0 0 1 1 1.2c-.3 1.6-1.4 3.3-3.6 3.8"/></svg><span><b style="color:var(--tinta);font-weight:600">Ranking do mês:</b> Marcos Vieira lidera a Zona Sul com R$ 2,8 mi e 100% dos repasses em dia.</span></div>' +
+        '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--vermelho);flex:none"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span><b style="color:var(--tinta);font-weight:600">Clique no cadastro</b> para abrir a vida do corretor na plataforma: dados completos, imóveis e extrato financeiro.</span></div>' +
       "</div>" +
     "</div>" },
 
   { id: "leads", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Leads VIP", rotuloLista: "22 · Leads VIP", vip: null,
+    title: "Leads VIP", rotuloLista: "23 · Leads VIP", vip: null,
     html: '<div class="corpo">' +
       menuWeb("leads") +
       '<div class="conteudo">' +
@@ -135,7 +132,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "oportunidades", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Oportunidades dos parceiros", rotuloLista: "23 · Oportunidades dos parceiros", vip: null,
+    title: "Oportunidades dos parceiros", rotuloLista: "24 · Oportunidades dos parceiros", vip: null,
     html: '<div class="corpo">' +
       menuWeb("oportunidades") +
       '<div class="conteudo">' +
@@ -158,30 +155,32 @@ window.CasaEloTELAS_WEB = [
 
   { id: "comissoes", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Comissões e repasses", rotuloLista: "24 · Comissões e repasses", vip: null,
+    title: "Comissões e repasses", rotuloLista: "25 · Comissões e repasses", vip: null,
     html: '<div class="corpo">' +
       menuWeb("comissoes") +
       '<div class="conteudo">' +
-        '<div class="h4" style="font-size:17px">Comissões e repasses · novembro</div>' +
-        '<div class="sub">Transparência total: o parceiro vê o mesmo extrato no aplicativo.</div>' +
-        '<div class="kpi-linha" style="margin:18px 0 20px">' +
+        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><div><div class="h4" style="font-size:17px">Comissões e repasses</div><div class="sub">Transparência total: o parceiro vê o mesmo extrato no aplicativo.</div></div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o formulário para lançar uma nova comissão para um parceiro.">+ Incluir nova comissão</button></div>' +
+        '<div class="kpi-linha" style="margin:18px 0 16px">' +
           "<div><b>R$ 214 mil</b><span>a repassar</span></div>" +
           "<div><b>R$ 180 mil</b><span>repassado no mês</span></div>" +
-          "<div><b>05/12</b><span>próximo lote</span></div>" +
+          "<div><b>05/12</b><span>próximo repasse</span></div>" +
           "<div><b>97%</b><span>em dia</span></div>" +
         "</div>" +
-        '<table>' +
+        '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div class="campo-web" style="flex:1;min-width:240px;max-width:340px;margin-top:0"><span>Buscar por parceiro, imóvel ou valor</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:15px;height:15px;flex:none"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg></div><div class="filtro" style="margin-bottom:0"><button class="chip" type="button" data-press aria-pressed="true">Todas</button><button class="chip" type="button" data-press aria-pressed="false">Agendadas</button><button class="chip" type="button" data-press aria-pressed="false">Pagas</button></div></div>' +
+        '<table style="margin-top:14px">' +
           '<tr><th>Parceiro</th><th>Origem</th><th>Valor</th><th>Data</th><th>Status</th></tr>' +
           '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Venda Jardim Europa</td><td>R$ 4.200</td><td>05/12</td><td><span class="badge b-ouro">Agendado</span></td></tr>' +
           '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Venda Beira-mar</td><td>R$ 3.150</td><td>05/12</td><td><span class="badge b-ouro">Agendado</span></td></tr>' +
           '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Venda Centro</td><td>R$ 8.150</td><td>02/11</td><td><span class="badge b-verde">Pago</span></td></tr>' +
+          '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Venda Menino Deus</td><td>R$ 2.400</td><td>26/10</td><td><span class="badge b-verde">Pago</span></td></tr>' +
         "</table>" +
+        '<div class="sub" style="margin-top:14px">As comissões mais recentes aparecem no topo.</div>' +
       "</div>" +
     "</div>" },
 
   { id: "sejaap", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Benefícios · pontos", rotuloLista: "25 · Benefícios · pontos", vip: null,
+    title: "Benefícios · pontos", rotuloLista: "26 · Benefícios · pontos", vip: null,
     html: '<div class="corpo">' +
       menuWeb("sejaap") +
       '<div class="conteudo">' +
@@ -192,27 +191,90 @@ window.CasaEloTELAS_WEB = [
           "<div><b class=\"conta\" data-para=\"3\">3</b><span>benefícios no catálogo</span></div>" +
           "<div><b class=\"conta\" data-para=\"31\">31</b><span>resgates realizados</span></div>" +
         "</div>" +
-        '<div class="rotulo">Catálogo de benefícios · disponíveis para resgate no app</div>' +
-        '<table>' +
-          '<tr><th>Benefício</th><th>Parceiro / tipo</th><th>Pontos</th><th>Status</th></tr>' +
-          '<tr><td><b style="font-weight:600">Curso Tráfego Imobiliário</b></td><td>Curso · Parceiro Academy</td><td>120</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Consulta jurídica de contratos</b></td><td>Consulta · Retaguarda jurídica</td><td>80</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Curso Negociação Avançada</b></td><td>Curso · Capacitação parceiros</td><td>150</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
-        "</table>" +
-        '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--vermelho);flex:none"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg><span><b style="color:var(--tinta);font-weight:600">Catálogo flexível:</b> qualquer parceiro ou tipo de benefício pode ser cadastrado e aparece no app para resgate.</span></div>' +
-        '<div class="rotulo" style="margin-top:20px">Resgates feitos pelos parceiros</div>' +
-        '<table>' +
-          '<tr><th>Corretor</th><th>Benefício</th><th>Pontos</th><th>Data</th><th>Status</th></tr>' +
-          '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Tráfego Imobiliário</td><td>− 120</td><td>18/11</td><td><span class="badge b-ouro">Voucher enviado</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Consulta jurídica de contratos</td><td>− 80</td><td>02/11</td><td><span class="badge b-verde">Agendado</span></td></tr>' +
-          '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Negociação Avançada</td><td>− 150</td><td>26/10</td><td><span class="badge b-verde">Concluído</span></td></tr>' +
-        "</table>" +
+        '<div class="abas" role="tablist" aria-label="Seções de benefícios">' +
+          '<button type="button" data-aba="ben" aria-pressed="true">Benefícios do catálogo</button>' +
+          '<button type="button" data-aba="res" aria-pressed="false">Resgates</button>' +
+        '</div>' +
+        '<div class="aba" data-aba="ben">' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div class="rotulo" style="margin:0">Catálogo · disponível para resgate no app</div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o formulário para cadastrar um benefício novo (nome, parceiro e pontos).">+ Novo benefício</button></div>' +
+          '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px"><div class="campo-web" style="flex:1;min-width:240px;max-width:340px;margin-top:0"><span>Buscar benefício ou parceiro</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:15px;height:15px;flex:none"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg></div><div class="filtro" style="margin-bottom:0"><button class="chip" type="button" data-press aria-pressed="true">Todos</button><button class="chip" type="button" data-press aria-pressed="false">Cursos</button><button class="chip" type="button" data-press aria-pressed="false">Consultas</button></div></div>' +
+          '<table style="margin-top:14px">' +
+            '<tr><th>Benefício</th><th>Parceiro / tipo</th><th>Pontos</th><th>Status</th><th>Ações</th></tr>' +
+            '<tr><td><b style="font-weight:600">Curso Tráfego Imobiliário</b></td><td>Curso · Parceiro Academy</td><td>120</td><td><span class="badge b-verde">Ativo</span></td><td><button class="chip" type="button" style="margin:0" data-aviso="No painel final, abre a edição do benefício: nome, parceiro e pontos.">Editar</button></td></tr>' +
+            '<tr><td><b style="font-weight:600">Consulta jurídica de contratos</b></td><td>Consulta · Retaguarda jurídica</td><td>80</td><td><span class="badge b-verde">Ativo</span></td><td><button class="chip" type="button" style="margin:0" data-aviso="No painel final, abre a edição do benefício: nome, parceiro e pontos.">Editar</button></td></tr>' +
+            '<tr><td><b style="font-weight:600">Curso Negociação Avançada</b></td><td>Curso · Capacitação parceiros</td><td>150</td><td><span class="badge b-verde">Ativo</span></td><td><button class="chip" type="button" style="margin:0" data-aviso="No painel final, abre a edição do benefício: nome, parceiro e pontos.">Editar</button></td></tr>' +
+          "</table>" +
+          '<div class="sub" style="margin-top:16px;display:flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;color:var(--vermelho);flex:none"><rect x="4" y="8.5" width="16" height="4" rx="1"/><path d="M6.5 12.5V20h11v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5c-1.8 0-4.5-.8-4.5-2.7C7.5 4.6 8.7 4 9.7 4c1.6 0 2.3 2.6 2.3 4.5z"/><path d="M12 8.5c1.8 0 4.5-.8 4.5-2.7C16.5 4.6 15.3 4 14.3 4c-1.6 0-2.3 2.6-2.3 4.5z"/></svg><span><b style="color:var(--tinta);font-weight:600">Catálogo flexível:</b> qualquer parceiro ou tipo de benefício pode ser cadastrado e aparece no app para resgate.</span></div>' +
+        '</div>' +
+        '<div class="aba" data-aba="res" hidden>' +
+          '<div class="rotulo" style="margin-top:16px">Resgates feitos pelos parceiros</div>' +
+          '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px"><div class="campo-web" style="flex:1;min-width:240px;max-width:340px;margin-top:0"><span>Buscar por corretor ou benefício</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:15px;height:15px;flex:none"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg></div><div class="filtro" style="margin-bottom:0"><button class="chip" type="button" data-press aria-pressed="true">Todos</button><button class="chip" type="button" data-press aria-pressed="false">Voucher enviado</button><button class="chip" type="button" data-press aria-pressed="false">Agendados</button><button class="chip" type="button" data-press aria-pressed="false">Concluídos</button></div></div>' +
+          '<table style="margin-top:14px">' +
+            '<tr><th>Corretor</th><th>Benefício</th><th>Pontos</th><th>Data</th><th>Status</th></tr>' +
+            '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Tráfego Imobiliário</td><td>− 120</td><td>18/11</td><td><span class="badge b-ouro">Voucher enviado</span></td></tr>' +
+            '<tr><td><b style="font-weight:600">Juliana Prado</b></td><td>Consulta jurídica de contratos</td><td>− 80</td><td>02/11</td><td><span class="badge b-verde">Agendado</span></td></tr>' +
+            '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Curso Negociação Avançada</td><td>− 150</td><td>26/10</td><td><span class="badge b-verde">Concluído</span></td></tr>' +
+          "</table>" +
+          '<div class="sub" style="margin-top:14px">Os resgates mais recentes aparecem no topo.</div>' +
+        '</div>' +
+      "</div>" +
+    "</div>" },
+
+  { id: "web-corretor", kind: "desk", tab: null,
+    origem: "Painel web", group: "🖥️ Painel da liderança (web)",
+    title: "Ficha do corretor", rotuloLista: "27 · Ficha do corretor (vida na plataforma)", vip: null,
+    html: '<div class="corpo">' +
+      menuWeb("parceiros") +
+      '<div class="conteudo">' +
+        '<button class="botao ghost" type="button" style="width:auto;margin-top:0;align-self:flex-start;padding:0 16px" data-go="parceiros">← Voltar aos corretores</button>' +
+        '<div style="display:flex;align-items:center;gap:14px;margin-top:16px"><div class="avatar">MV</div><div style="min-width:0"><div class="h4" style="font-size:17px">Marcos Vieira</div><div class="sub">Parceiro desde março · Porto Alegre · CRECI ativo</div></div><span class="badge b-ouro">Categoria Ouro</span><span class="badge b-verde">Ativo</span></div>' +
+        '<div class="abas" role="tablist" aria-label="Ficha do corretor">' +
+          '<button type="button" data-aba="dados" aria-pressed="true">Dados cadastrais</button>' +
+          '<button type="button" data-aba="imov" aria-pressed="false">Imóveis cadastrados</button>' +
+          '<button type="button" data-aba="extr" aria-pressed="false">Extrato financeiro</button>' +
+        '</div>' +
+        '<div class="aba" data-aba="dados">' +
+          '<div class="card" style="margin-top:16px;margin-bottom:0;max-width:620px">' +
+            '<div class="status-linha"><span>E-mail</span><b>marcos@corretor.com.br</b></div>' +
+            '<div class="status-linha"><span>Telefone</span><b>(51) 98123-4567</b></div>' +
+            '<div class="status-linha"><span>Cidade de atuação</span><b>Porto Alegre</b></div>' +
+            '<div class="status-linha"><span>CRECI</span><b>RS-27.481-F</b></div>' +
+            '<div class="status-linha"><span>Instagram</span><b>@marcos.corretor</b></div>' +
+            '<div class="status-linha"><span>Categoria</span><b><span class="badge b-ouro">Ouro</span></b></div>' +
+            '<div class="status-linha"><span>Vendas totais como parceiro</span><b>5 · R$ 6,2 mi</b></div>' +
+            '<div class="status-linha"><span>Pontos de benefícios</span><b>240</b></div>' +
+            '<div class="status-linha" style="border-bottom:0"><span>Indicações feitas</span><b>2 em análise</b></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="aba" data-aba="imov" hidden>' +
+          '<table style="margin-top:16px">' +
+            '<tr><th>Imóvel</th><th>Valor</th><th>Situação</th></tr>' +
+            '<tr><td><b style="font-weight:600">Casa 3 dormitórios · Passo da Areia</b></td><td>R$ 620.000</td><td><span class="badge b-verde">À venda · na vitrine</span></td></tr>' +
+            '<tr><td><b style="font-weight:600">Apartamento 2 dormitórios · Menino Deus</b></td><td>R$ 450.000</td><td><span class="badge b-neutro">Em aprovação</span></td></tr>' +
+            '<tr><td><b style="font-weight:600">Casa · Jardim Europa</b></td><td>R$ 1.120.000</td><td><span class="badge b-ouro">Vendido em 27/11</span></td></tr>' +
+            '<tr><td><b style="font-weight:600">Cobertura 2 pavimentos · Centro</b></td><td>R$ 2.390.000</td><td><span class="badge b-ouro">Vendido em 02/11</span></td></tr>' +
+          "</table>" +
+          '<div class="sub" style="margin-top:14px">4 imóveis cadastrados · 2 vendidos pela vitrine do programa.</div>' +
+        '</div>' +
+        '<div class="aba" data-aba="extr" hidden>' +
+          '<div class="card destaque" style="margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:620px">' +
+            '<div><div class="sub">Comissões geradas</div><div class="preco" style="font-size:24px">R$ 12.350</div></div>' +
+            '<span class="badge b-verm" style="text-align:right">2 vendas<br>aprovadas</span>' +
+          '</div>' +
+          '<table style="margin-top:14px">' +
+            '<tr><th>Data</th><th>Origem</th><th>Valor</th><th>Situação</th></tr>' +
+            '<tr><td>27/11</td><td>Comissão · venda Jardim Europa</td><td>R$ 4.200</td><td><span class="badge b-ouro">Agendado</span></td></tr>' +
+            '<tr><td>02/11</td><td>Comissão · venda Centro</td><td>R$ 8.150</td><td><span class="badge b-verde">Pago</span></td></tr>' +
+            '<tr><td>12/11</td><td>Adiantamento de comissão</td><td>− R$ 1.000</td><td><span class="badge b-neutro">Desconta na próxima</span></td></tr>' +
+          "</table>" +
+          '<div class="sub" style="margin-top:14px">O corretor vê este mesmo extrato no aplicativo.</div>' +
+        '</div>' +
       "</div>" +
     "</div>" },
 
   { id: "notifica", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Enviar notificação", rotuloLista: "26 · Enviar notificação", vip: null,
+    title: "Enviar notificação", rotuloLista: "28 · Enviar notificação", vip: null,
     html: '<div class="corpo">' +
       menuWeb("notifica") +
       '<div class="conteudo">' +
@@ -239,7 +301,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "smtx", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Sincronização SMTX", rotuloLista: "27 · Sincronização SMTX", vip: null,
+    title: "Sincronização SMTX", rotuloLista: "29 · Sincronização SMTX", vip: null,
     html: '<div class="corpo">' +
       menuWeb("smtx") +
       '<div class="conteudo">' +
@@ -264,7 +326,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "equipe", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Equipe admin", rotuloLista: "28 · Equipe admin", vip: null,
+    title: "Equipe admin", rotuloLista: "30 · Equipe admin", vip: null,
     html: '<div class="corpo">' +
       menuWeb("equipe") +
       '<div class="conteudo">' +
@@ -281,7 +343,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "motivos", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Motivos de desativação", rotuloLista: "29 · Motivos de desativação", vip: null,
+    title: "Motivos de desativação", rotuloLista: "31 · Motivos de desativação", vip: null,
     html: '<div class="corpo">' +
       menuWeb("motivos") +
       '<div class="conteudo">' +
@@ -299,7 +361,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "politicas", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Políticas de uso e privacidade", rotuloLista: "30 · Políticas de uso e privacidade", vip: null,
+    title: "Políticas de uso e privacidade", rotuloLista: "32 · Políticas de uso e privacidade", vip: null,
     html: '<div class="corpo">' +
       menuWeb("politicas") +
       '<div class="conteudo">' +
@@ -315,7 +377,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "config", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Configurações", rotuloLista: "31 · Configurações da plataforma", vip: null,
+    title: "Configurações", rotuloLista: "33 · Configurações da plataforma", vip: null,
     html: '<div class="corpo">' +
       menuWeb("config") +
       '<div class="conteudo">' +
@@ -337,12 +399,14 @@ window.CasaEloTELAS_WEB = [
             '</div>' +
           '</div>' +
           '<div style="flex:1;min-width:0">' +
-            '<div style="font-size:13px;font-weight:600">Repasses</div>' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:600;margin-top:20px"><span>Categorias dos corretores</span><button class="botao ghost" type="button" style="width:auto;margin-top:0;padding:0 14px;font-size:11.5px" data-aviso="No painel final, abre o formulário para criar uma nova categoria: nome, critério de entrada e selo.">+ Nova categoria</button></div>' +
             '<div class="card" style="margin-top:10px;margin-bottom:0">' +
-              '<div class="status-linha"><span>Lote</span><b>todo dia 05</b></div>' +
-              '<div class="status-linha"><span>Periodicidade</span><b>mensal</b></div>' +
-              '<div class="status-linha" style="border-bottom:0"><span>Extrato no app</span><b>igual ao painel</b></div>' +
+              '<div class="status-linha"><span><span class="badge b-bronze">Bronze</span></span><b>até 2 vendas no semestre</b></div>' +
+              '<div class="status-linha"><span><span class="badge b-prata">Prata</span></span><b>3 vendas ou R$ 2 mi no semestre</b></div>' +
+              '<div class="status-linha"><span><span class="badge b-ouro">Ouro</span></span><b>5 vendas ou R$ 4 mi no semestre</b></div>' +
+              '<div class="status-linha" style="border-bottom:0"><span><span class="badge b-verde">Platina</span></span><b>10 vendas ou R$ 8 mi no semestre</b></div>' +
             '</div>' +
+            '<div class="sub" style="margin-top:8px">A categoria aparece na lista de corretores e no perfil do corretor, e sobe automaticamente conforme as vendas.</div>' +
             '<div style="font-size:13px;font-weight:600;margin-top:20px">Segurança</div>' +
             '<div class="card" style="margin-top:10px;margin-bottom:0">' +
               '<div class="status-linha"><span>Dupla verificação</span><b>ativa</b></div>' +

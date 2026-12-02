@@ -147,6 +147,17 @@
         el.setAttribute("aria-pressed", el.getAttribute("aria-pressed") === "true" ? "false" : "true");
       });
     });
+    moldura.querySelectorAll(".abas button[data-aba]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var escopo = el.closest(".px, .conteudo") || document;
+        escopo.querySelectorAll(".abas button[data-aba]").forEach(function (c) {
+          c.setAttribute("aria-pressed", c === el ? "true" : "false");
+        });
+        escopo.querySelectorAll(".aba[data-aba]").forEach(function (s) {
+          s.hidden = s.getAttribute("data-aba") !== el.getAttribute("data-aba");
+        });
+      });
+    });
     moldura.querySelectorAll(".conta[data-para]").forEach(contar);
 
     ajustar();
