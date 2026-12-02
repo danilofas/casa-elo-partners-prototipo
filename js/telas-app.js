@@ -42,9 +42,31 @@ window.CasaEloTELAS = [
       "</button>" +
     "</div>" },
 
+  { id: "recuperar", kind: "phone", gate: true, tab: null,
+    origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
+    title: "Recuperar acesso", rotuloLista: "3 · Recuperar acesso (senha)", vip: null,
+    html: '<div class="hero" style="flex:none;height:auto;min-height:150px;justify-content:center;padding-top:24px;padding-bottom:34px">' +
+      '<div class="arte-curta" style="display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="width:56px;height:56px"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="18.2" cy="6.2" r="3.4" fill="#C8102E" stroke="#fff" stroke-width="1.4"/><path d="m16.6 6.3 1.2 1.2 2-2.2" stroke="#fff" stroke-width="1.3"/></svg></div>' +
+      '<div class="selo">RECUPERAÇÃO DE ACESSO</div>' +
+      LOGO() +
+      '<p style="font-size:11px;opacity:.88;margin-top:8px;line-height:1.6">Perdeu a senha? Enviamos um código para o seu e-mail e celular.</p>' +
+    "</div>" +
+    '<div class="px" style="margin-top:-22px;position:relative;z-index:2;padding-bottom:14px">' +
+      '<div class="card" style="box-shadow:0 12px 28px rgba(33,27,25,.14)">' +
+        '<div class="h4">Recuperar acesso</div>' +
+        '<div class="sub">Confirme seu e-mail cadastrado para receber o código.</div>' +
+        '<div class="campo" style="margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><b>marcos@corretor.com.br</b></div>' +
+        '<button class="botao ghost" type="button" style="margin-top:10px" data-aviso="No aplicativo, o código de verificação chega por e-mail e SMS em instantes.">Enviar código de verificação</button>' +
+        '<div class="campo" style="margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.5" r="1.2" fill="currentColor" stroke="none"/></svg><b>Código · 4 8 2 6</b></div>' +
+        '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><b>Nova senha · ••••••••</b></div>' +
+        '<button class="botao" type="button" data-salvar="Redefinindo…" data-go="login">Redefinir senha</button>' +
+        '<div class="sub" style="text-align:center;margin-top:10px">Sem acesso ao e-mail?<br><b>Falar com a Gerência</b></div>' +
+      "</div>" +
+    "</div>" },
+
   { id: "convite", kind: "phone", gate: true, tab: null,
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Convite privado", rotuloLista: "3 · Convite privado (código + QR)", vip: null,
+    title: "Convite privado", rotuloLista: "4 · Convite privado (código + QR)", vip: null,
     html: '<div style="background:linear-gradient(165deg,var(--vermelho-escuro),var(--vermelho));color:#fff;justify-content:center;text-align:center;padding:0 26px;flex:1;display:flex;flex-direction:column">' +
       '<div class="selo">CONVITE PRIVADO</div>' +
       LOGO() +
@@ -66,7 +88,7 @@ window.CasaEloTELAS = [
 
   { id: "inicio", kind: "phone", tab: "inicio",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Início", rotuloLista: "4 · Início (meta do mês)", 
+    title: "Início", rotuloLista: "5 · Início (meta do mês)",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><button class="icone-app" type="button" data-aviso="No aplicativo, abre as notificações do corretor." aria-label="Notificações">' + I.sino + '<i class="ping-dot"></i></button></div>' +
     '<div class="px">' +
@@ -90,6 +112,10 @@ window.CasaEloTELAS = [
         '<div><b class="conta" data-para="240">240</b><span>pontos de benefícios</span></div>' +
         "<div><b>2</b><span>vendas</span></div>" +
       "</div>" +
+      '<div style="display:flex;gap:8px;margin-top:14px">' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="aluguel">+ Imóvel p/ aluguel</button>' +
+        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="oportunidade">+ Abrir oportunidade</button>' +
+      "</div>" +
       '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
       '<button class="card click" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-bottom:0">' +
         '<div class="item-topo"><span class="ico-topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h5.5L11 21l8-10.5h-5.5z"/></svg></span><span style="color:var(--tinta-suave)">→</span></div>' +
@@ -100,11 +126,12 @@ window.CasaEloTELAS = [
 
   { id: "vitrine", kind: "phone", tab: "vitrine",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Vitrine de imóveis", rotuloLista: "5 · Vitrine sincronizada", vip: null,
+    title: "Vitrine de imóveis", rotuloLista: "6 · Vitrine sincronizada", vip: null,
     html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><span class="badge b-verde">sincronizado há 2 min</span></div>' +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg>Buscar por bairro, tipo ou código</div>' +
-      '<div style="margin-top:10px"><button class="chip" type="button" data-press aria-pressed="true">Exclusividades</button><button class="chip" type="button" data-press aria-pressed="false">Lançamentos</button><button class="chip" type="button" data-press aria-pressed="false">Redução</button></div>' +
+      '<div class="sub" style="font-size:10.5px;margin-top:6px;display:flex;align-items:flex-start;gap:6px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;flex:none;margin-top:1px"><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="4.5"/></svg><span>Busca inteligente: escreva <b>apto 3 quartos beira-mar até 1 mi</b> e o app entende e filtra.</span></div>' +
+      '<div style="margin-top:10px"><button class="chip" type="button" data-press aria-pressed="true">Exclusividades</button><button class="chip" type="button" data-press aria-pressed="false">Lançamentos</button><button class="chip" type="button" data-press aria-pressed="false">Redução</button><button class="chip" type="button" data-press aria-pressed="false">De parceiros</button></div>' +
       '<button class="card click" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
         '<div class="foto" style="border-radius:17px 17px 0 0">Casa em condomínio · Alphaville</div>' +
         '<div style="padding:12px 16px 14px">' +
@@ -123,12 +150,22 @@ window.CasaEloTELAS = [
           '<div class="linha-mini"><span>3 quartos</span><span>2 vagas</span><span>145 m²</span></div>' +
         "</div>" +
       "</button>" +
+      '<button class="card click" type="button" data-aviso="No aplicativo, abre o detalhe do imóvel compartilhado por outro parceiro, com os dados do anunciante." style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
+        '<div class="foto c2" style="border-radius:17px 17px 0 0;background:linear-gradient(135deg,#CDB4A0,#8C6A55)">Cobertura Centro · carteira de parceiro</div>' +
+        '<div style="padding:12px 16px 14px">' +
+          '<span class="badge b-ouro">IMÓVEL DE PARCEIRO</span>' +
+          '<div class="h4" style="margin-top:6px;font-size:14px">Cobertura 2 pavimentos · Centro</div>' +
+          '<div class="preco" style="margin-top:2px">R$ 2.390.000</div>' +
+          '<div class="linha-mini"><span>4 quartos</span><span>4 vagas</span><span>anunciado por R. Nunes</span></div>' +
+        "</div>" +
+      "</button>" +
+      '<div class="sub" style="font-size:10.5px;margin-top:8px">Imóveis da carteira de parceiros, quando autorizados, aparecem aqui com a etiqueta dourada.</div>' +
       '<button type="button" style="background:none;border:0;width:100%;text-align:center;font-family:inherit;font-size:12px;font-weight:600;color:var(--vermelho);padding:6px 0" data-aviso="No aplicativo, abre a lista completa com todos os imóveis disponíveis para parceiros.">Ver mais 12 exclusivos →</button>' +
     "</div>" },
 
   { id: "detalhe", kind: "phone", tab: "vitrine",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
-    title: "Detalhe do imóvel", rotuloLista: "6 · Detalhe do imóvel", 
+    title: "Detalhe do imóvel", rotuloLista: "7 · Detalhe do imóvel",
     vip: "Gerência &amp; Diretoria<small>Canal VIP</small>",
     html: '<div class="appbar" style="justify-content:flex-start;gap:10px"><button class="icone-app" type="button" data-aviso="No aplicativo, volta para a vitrine." aria-label="Voltar">←</button><div class="logo-app">CASA ELO <span>PARTNERS</span></div></div>' +
     '<div class="px">' +
