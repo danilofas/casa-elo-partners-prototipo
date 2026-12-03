@@ -6,7 +6,6 @@
     var itens = [
       { id: "visao", rotulo: "Visão geral" },
       { id: "parceiros", rotulo: "Corretores parceiros" },
-      { id: "leads", rotulo: "Leads VIP" },
       { id: "oportunidades", rotulo: "Oportunidades dos parceiros" },
       { aviso: "No aplicativo final, este módulo mostra os imóveis e exclusividades da vitrine sincronizada.", rotulo: "Imóveis & exclusividades" },
       { id: "comissoes", rotulo: "Comissões e repasses" },
@@ -36,7 +35,7 @@ window.CasaEloTELAS_WEB = [
       '<div class="entrada-esq">' +
         '<div class="selo" style="display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:4px 12px;font-size:9.5px;font-weight:600;letter-spacing:1.6px;margin-bottom:12px;align-self:flex-start">PAINEL DA LIDERANÇA</div>' +
         LOGO +
-        '<p style="font-size:12px;opacity:.9;margin-top:10px;line-height:1.65">Acompanhe parceiros, leads VIP, vendas e repasses em tempo real.</p>' +
+        '<p style="font-size:12px;opacity:.9;margin-top:10px;line-height:1.65">Acompanhe parceiros, vendas e repasses em tempo real.</p>' +
         '<div class="prova" style="text-align:left">' +
           "<div><b>38</b>parceiros ativos</div>" +
           "<div><b>R$ 4,2 mi</b>vendas no mês</div>" +
@@ -60,7 +59,7 @@ window.CasaEloTELAS_WEB = [
       menuWeb("visao") +
       '<div class="conteudo">' +
         '<div class="h4" style="font-size:19px">Visão geral · novembro</div>' +
-        '<div class="sub" style="margin-top:10px">38 parceiros ativos · 24 leads VIP hoje</div>' +
+        '<div class="sub" style="margin-top:10px">38 parceiros ativos · 12 exclusivos na vitrine</div>' +
         '<div style="display:flex;gap:46px;align-items:stretch;margin-top:30px">' +
           '<div style="flex:1.6;min-width:0">' +
             '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><div style="font-size:13px;font-weight:600">Vendas por mês</div><div class="filtro" style="margin-bottom:0"><button class="chip" type="button" data-press aria-pressed="true">Mês atual</button><button class="chip" type="button" data-press aria-pressed="false">6 meses</button><button class="chip" type="button" data-press aria-pressed="false">2026</button></div></div>' +
@@ -108,31 +107,9 @@ window.CasaEloTELAS_WEB = [
       "</div>" +
     "</div>" },
 
-  { id: "leads", kind: "desk", tab: null,
-    origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Leads VIP", rotuloLista: "23 · Leads VIP", vip: null,
-    html: '<div class="corpo">' +
-      menuWeb("leads") +
-      '<div class="conteudo">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div><div class="h4" style="font-size:17px">Leads VIP · hoje</div><div class="sub">Cada lead abre conversa direta no WhatsApp da liderança.</div></div><button class="botao ghost" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, exporta os leads do dia em planilha."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;vertical-align:-2px;margin-right:5px"><path d="M12 4v12m0 0-4.5-4.5M12 16l4.5-4.5"/><path d="M4.5 20h15"/></svg>Exportar leads do dia</button></div>' +
-        '<div class="kpi-linha" style="margin:16px 0 6px">' +
-          "<div><b>11</b><span>novos hoje</span></div>" +
-          "<div><b>8</b><span>em conversa</span></div>" +
-          "<div><b>5</b><span>visitas marcadas</span></div>" +
-        "</div>" +
-        '<div class="card" style="margin-top:14px;margin-bottom:0;padding:4px 16px">' +
-          '<div class="lista">' +
-            '<div><div class="ico" style="background:var(--vermelho-claro);color:var(--vermelho);font-weight:700;font-size:12px">IN</div><div class="txt"><b>Investidor · Porto Alegre</b><small>Casa Alphaville · R$ 1,85 mi · pedido: visita com exclusividade</small></div><span class="badge b-verm">GERÊNCIA</span></div>' +
-            '<div><div class="ico">FA</div><div class="txt"><b>Família · buscando 3 dormitórios</b><small>Apto beira-mar · R$ 980 mil · financiamento em análise</small></div><span class="badge b-verm">DIRETORIA</span></div>' +
-            '<div><div class="ico">SR</div><div class="txt"><b>Casal · segunda residência</b><small>Cobertura Centro · R$ 2,39 mi · quer comparar 2 opções</small></div><span class="badge b-verm">GERÊNCIA</span></div>' +
-          "</div>" +
-        "</div>" +
-      "</div>" +
-    "</div>" },
-
   { id: "oportunidades", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Oportunidades dos parceiros", rotuloLista: "24 · Oportunidades dos parceiros", vip: null,
+    title: "Oportunidades dos parceiros", rotuloLista: "23 · Oportunidades dos parceiros", vip: null,
     html: '<div class="corpo">' +
       menuWeb("oportunidades") +
       '<div class="conteudo">' +
@@ -155,7 +132,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "comissoes", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Comissões e repasses", rotuloLista: "25 · Comissões e repasses", vip: null,
+    title: "Comissões e repasses", rotuloLista: "24 · Comissões e repasses", vip: null,
     html: '<div class="corpo">' +
       menuWeb("comissoes") +
       '<div class="conteudo">' +
@@ -180,7 +157,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "sejaap", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Benefícios · pontos", rotuloLista: "26 · Benefícios · pontos", vip: null,
+    title: "Benefícios · pontos", rotuloLista: "25 · Benefícios · pontos", vip: null,
     html: '<div class="corpo">' +
       menuWeb("sejaap") +
       '<div class="conteudo">' +
@@ -222,7 +199,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "web-corretor", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Ficha do corretor", rotuloLista: "27 · Ficha do corretor (vida na plataforma)", vip: null,
+    title: "Ficha do corretor", rotuloLista: "26 · Ficha do corretor (vida na plataforma)", vip: null,
     html: '<div class="corpo">' +
       menuWeb("parceiros") +
       '<div class="conteudo">' +
@@ -274,7 +251,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "notifica", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Enviar notificação", rotuloLista: "28 · Enviar notificação", vip: null,
+    title: "Enviar notificação", rotuloLista: "27 · Enviar notificação", vip: null,
     html: '<div class="corpo">' +
       menuWeb("notifica") +
       '<div class="conteudo">' +
@@ -301,7 +278,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "smtx", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Sincronização SMTX", rotuloLista: "29 · Sincronização SMTX", vip: null,
+    title: "Sincronização SMTX", rotuloLista: "28 · Sincronização SMTX", vip: null,
     html: '<div class="corpo">' +
       menuWeb("smtx") +
       '<div class="conteudo">' +
@@ -326,7 +303,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "equipe", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Equipe admin", rotuloLista: "30 · Equipe admin", vip: null,
+    title: "Equipe admin", rotuloLista: "29 · Equipe admin", vip: null,
     html: '<div class="corpo">' +
       menuWeb("equipe") +
       '<div class="conteudo">' +
@@ -343,7 +320,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "motivos", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Motivos de desativação", rotuloLista: "31 · Motivos de desativação", vip: null,
+    title: "Motivos de desativação", rotuloLista: "30 · Motivos de desativação", vip: null,
     html: '<div class="corpo">' +
       menuWeb("motivos") +
       '<div class="conteudo">' +
@@ -361,7 +338,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "politicas", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Políticas de uso e privacidade", rotuloLista: "32 · Políticas de uso e privacidade", vip: null,
+    title: "Políticas de uso e privacidade", rotuloLista: "31 · Políticas de uso e privacidade", vip: null,
     html: '<div class="corpo">' +
       menuWeb("politicas") +
       '<div class="conteudo">' +
@@ -377,7 +354,7 @@ window.CasaEloTELAS_WEB = [
 
   { id: "config", kind: "desk", tab: null,
     origem: "Painel web", group: "🖥️ Painel da liderança (web)",
-    title: "Configurações", rotuloLista: "33 · Configurações da plataforma", vip: null,
+    title: "Configurações", rotuloLista: "32 · Configurações da plataforma", vip: null,
     html: '<div class="corpo">' +
       menuWeb("config") +
       '<div class="conteudo">' +

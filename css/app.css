@@ -312,3 +312,21 @@
   tr[data-go]{cursor:pointer}
   tr[data-go]:hover td{background:#FBF6F3}
   .web .conteudo .card{box-shadow:0 2px 10px rgba(33,27,25,.06)}
+
+  /* ===== v14 · identidade vermelha mais presente em todas as telas ===== */
+  .appbar{background:linear-gradient(165deg,var(--vermelho-escuro),var(--vermelho));color:#fff;border-radius:0 0 22px 22px;padding-bottom:12px;box-shadow:0 8px 18px rgba(200,16,46,.18)}
+  .appbar .logo-app{color:#fff}
+  .appbar .logo-app span{color:rgba(255,255,255,.85)}
+  .appbar .icone-app{color:rgba(255,255,255,.92)}
+  .appbar .ping-dot{background:#fff;border-color:var(--vermelho)}
+  .appbar .badge.b-verde{box-shadow:0 1px 5px rgba(33,27,25,.22)}
+  .botao.leve{background:var(--vermelho-claro);color:var(--vermelho);border:1px solid #F3C9D0}
+  .campo{background:var(--cartao);border-color:#EED8DB}
+  .campo svg{color:var(--vermelho)}
+  .ico-topo.neutro{background:var(--vermelho-claro);color:var(--vermelho)}
+  .lista .ico{background:var(--vermelho-claro);color:var(--vermelho)}
+  .kpi-linha b{color:var(--vermelho)}
+  .preco{color:var(--vermelho)}
+  .rotulo{display:flex;align-items:center;gap:6px}
+  .rotulo::before{content:"";width:14px;height:3px;border-radius:99px;background:var(--vermelho);flex:none}
+  .cartoes .item{border-left:3px solid #F6DCDF}

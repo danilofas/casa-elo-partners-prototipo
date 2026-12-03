@@ -206,7 +206,7 @@
     document.body.insertAdjacentHTML("beforeend",
       '<div class="estudio">' +
         '<header class="topo-estudio">' +
-          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v12 · 31 telas") + '</span></div>' +
+          '<div class="logo"><span class="marca"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 10.5V19h11v-8.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CASA ELO <em>PARTNERS</em></span><span class="versao">' + (cfg.chip || "v14 · 32 telas") + '</span></div>' +
           '<div class="grow"></div>' +
           '<div class="nome-tela"></div>' +
           '<button class="btn-icone" type="button" id="ant" aria-label="Tela anterior">←</button>' +

@@ -194,9 +194,9 @@ window.CasaEloTELAS_APP2 = [
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Indicar um parceiro</div>' +
       '<div class="sub">A indicação aprovada rende <b style="color:var(--vermelho);font-weight:600">+50 pontos</b> para você.</div>' +
-      '<div class="card" style="margin-top:14px;text-align:center">' +
+      '<div class="card destaque" style="margin-top:14px;text-align:center">' +
         '<div class="sub">SEU CÓDIGO DE PARCEIRO</div>' +
-        '<div style="font-size:21px;font-weight:700;letter-spacing:1px;margin-top:4px" class="conta">MV-2481</div>' +
+        '<div style="font-size:21px;font-weight:700;letter-spacing:1px;margin-top:4px;color:var(--vermelho)" class="conta">MV-2481</div>' +
         '<button class="botao" type="button" data-aviso="No aplicativo, abre o compartilhamento do convite (WhatsApp, e-mail ou link).">Compartilhar convite</button>' +
       "</div>" +
       '<div class="rotulo">Como funciona</div>' +

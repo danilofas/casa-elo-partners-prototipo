@@ -113,8 +113,8 @@ window.CasaEloTELAS = [
         "<div><b>2</b><span>vendas</span></div>" +
       "</div>" +
       '<div style="display:flex;gap:8px;margin-top:14px">' +
-        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="aluguel">+ Imóvel p/ aluguel</button>' +
-        '<button class="botao ghost" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="oportunidade">+ Abrir oportunidade</button>' +
+        '<button class="botao leve" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="aluguel">+ Imóvel p/ aluguel</button>' +
+        '<button class="botao leve" type="button" style="margin-top:0;width:auto;flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px" data-go="oportunidade">+ Abrir oportunidade</button>' +
       "</div>" +
       '<div class="rotulo" style="margin:16px 0 6px">Oportunidade de hoje</div>' +
       '<button class="card click destaque" type="button" data-go="detalhe" style="display:block;width:100%;text-align:left;padding:12px 14px 13px;margin-bottom:0">' +
@@ -127,7 +127,7 @@ window.CasaEloTELAS = [
   { id: "vitrine", kind: "phone", tab: "vitrine",
     origem: "App do corretor", group: "📱 Aplicativo do corretor (mobile)",
     title: "Vitrine de imóveis", rotuloLista: "6 · Vitrine sincronizada", vip: null,
-    html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><span class="badge b-verde">sincronizado há 2 min</span></div>' +
+    html: '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div><span class="badge b-verde">sincronizado · 2 min</span></div>' +
     '<div class="px" style="padding-bottom:14px">' +
       '<div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg>Buscar por bairro, tipo ou código</div>' +
       '<div class="sub" style="font-size:10.5px;margin-top:6px;display:flex;align-items:flex-start;gap:6px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;flex:none;margin-top:1px"><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="4.5"/></svg><span>Busca inteligente: escreva <b>apto 3 quartos beira-mar até 1 mi</b> e o app entende e filtra.</span></div>' +
