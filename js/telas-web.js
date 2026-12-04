@@ -1,6 +1,9 @@
 (function () {
   var I = window.CasaElo.icones;
   var LOGO = '<div style="font-weight:700;letter-spacing:2px;font-size:14px;color:#fff">CASA ELO <span style="opacity:.85;font-weight:500">PARTNERS</span></div>';
+  var BUSCA_WEB = function (txt) {
+    return '<div class="campo-web" style="margin-top:14px"><span>Buscar ' + txt + '</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:15px;height:15px;flex:none"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg></div>';
+  };
 
   function menuWeb(atual) {
     var itens = [
@@ -120,6 +123,7 @@ window.CasaEloTELAS_WEB = [
           "<div><b>2</b><span>respostas hoje</span></div>" +
           "<div><b>4</b><span>com arquivo anexado</span></div>" +
         "</div>" +
+        BUSCA_WEB("por parceiro, imóvel ou status") +
         '<table>' +
           '<tr><th>Parceiro</th><th>Oportunidade</th><th>Anexo</th><th>Data</th><th>Status</th></tr>' +
           '<tr><td><b style="font-weight:600">Marcos Vieira</b></td><td>Cliente busca apto 3 dorm. Moinhos até R$ 1,5 mi</td><td>PDF · conversa</td><td>01/12</td><td><span class="badge b-ouro">Em análise</span></td></tr>' +
@@ -224,6 +228,7 @@ window.CasaEloTELAS_WEB = [
           '</div>' +
         '</div>' +
         '<div class="aba" data-aba="imov" hidden>' +
+          BUSCA_WEB("por imóvel ou situação") +
           '<table style="margin-top:16px">' +
             '<tr><th>Imóvel</th><th>Valor</th><th>Situação</th></tr>' +
             '<tr><td><b style="font-weight:600">Casa 3 dormitórios · Passo da Areia</b></td><td>R$ 620.000</td><td><span class="badge b-verde">À venda · na vitrine</span></td></tr>' +
@@ -238,6 +243,7 @@ window.CasaEloTELAS_WEB = [
             '<div><div class="sub">Comissões geradas</div><div class="preco" style="font-size:24px">R$ 12.350</div></div>' +
             '<span class="badge b-verm" style="text-align:right">2 vendas<br>aprovadas</span>' +
           '</div>' +
+          BUSCA_WEB("por data, origem ou valor") +
           '<table style="margin-top:14px">' +
             '<tr><th>Data</th><th>Origem</th><th>Valor</th><th>Situação</th></tr>' +
             '<tr><td>27/11</td><td>Comissão · venda Jardim Europa</td><td>R$ 4.200</td><td><span class="badge b-ouro">Agendado</span></td></tr>' +
@@ -266,6 +272,7 @@ window.CasaEloTELAS_WEB = [
           '<button class="botao tinta" type="button" style="width:auto;margin-top:14px;padding:0 22px" data-aviso="No painel final, envia o aviso direto para o aplicativo dos parceiros selecionados.">Enviar notificação</button>' +
         '</div>' +
         '<div class="rotulo" style="margin-top:20px">Enviadas recentemente</div>' +
+        BUSCA_WEB("por título ou data de envio") +
         '<div class="card" style="margin-top:6px;margin-bottom:0;padding:4px 16px">' +
           '<div class="lista">' +
             '<div><div class="ico">✓</div><div class="txt"><b>Redução Alphaville −8%</b><small>38 parceiros · 27/11 · aberta por 31</small></div></div>' +
@@ -290,6 +297,7 @@ window.CasaEloTELAS_WEB = [
           "<div><b>0</b><span>falhas</span></div>" +
           "<div><b>3</b><span>novos hoje</span></div>" +
         "</div>" +
+        BUSCA_WEB("por imóvel ou código SMTX") +
         '<table>' +
           '<tr><th>Imóvel</th><th>Origem SMTX</th><th>Atualizado</th><th>Status</th></tr>' +
           '<tr><td><b style="font-weight:600">Casa em condomínio · Alphaville</b></td><td>SMTX #4012</td><td>hoje 09:12</td><td><span class="badge b-verde">Sincronizado</span></td></tr>' +
@@ -308,6 +316,7 @@ window.CasaEloTELAS_WEB = [
       menuWeb("equipe") +
       '<div class="conteudo">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div><div class="h4" style="font-size:17px">Equipe admin</div><div class="sub">Usuários da liderança com acesso ao painel e dupla verificação por SMS.</div></div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o formulário de cadastro do novo usuário admin.">+ Novo usuário admin</button></div>' +
+        BUSCA_WEB("por nome, perfil ou e-mail") +
         '<table style="margin-top:16px">' +
           '<tr><th>Usuário</th><th>Perfil</th><th>E-mail</th><th>Status</th></tr>' +
           '<tr><td><b style="font-weight:600">Marina Bassetto</b></td><td>Diretoria</td><td>marina@casaelo.com.br</td><td><span class="badge b-verde">Ativo</span></td></tr>' +
@@ -325,7 +334,8 @@ window.CasaEloTELAS_WEB = [
       menuWeb("motivos") +
       '<div class="conteudo">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div><div class="h4" style="font-size:17px">Motivos de desativação</div><div class="sub">Motivos que o parceiro vê quando diz que o imóvel saiu da carteira na revisão de 45 dias.</div></div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o campo para cadastrar um novo motivo.">+ Novo motivo</button></div>' +
-        '<div class="card" style="margin-top:18px;margin-bottom:0;padding:4px 16px;max-width:560px">' +
+        BUSCA_WEB("por motivo ou uso no mês") +
+        '<div class="card" style="margin-top:14px;margin-bottom:0;padding:4px 16px;max-width:560px">' +
           '<div class="lista">' +
             '<div><div class="ico">✓</div><div class="txt"><b>Vendido</b><small>padrão do programa · 12 usos este mês</small></div><span class="badge b-verde">Ativo</span></div>' +
             '<div><div class="ico">✓</div><div class="txt"><b>Proprietário retirou da venda</b><small>7 usos este mês</small></div><span class="badge b-verde">Ativo</span></div>' +
@@ -343,6 +353,7 @@ window.CasaEloTELAS_WEB = [
       menuWeb("politicas") +
       '<div class="conteudo">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><div><div class="h4" style="font-size:17px">Políticas de uso e privacidade</div><div class="sub">O texto publicado aparece no aplicativo do parceiro (Perfil → Política de uso e privacidade).</div></div><button class="botao" type="button" style="width:auto;margin-top:0;padding:0 18px" data-aviso="No painel final, abre o editor para redigir a nova versão da política.">+ Nova versão</button></div>' +
+        BUSCA_WEB("por versão ou data de vigência") +
         '<table style="margin-top:16px">' +
           '<tr><th>Versão</th><th>Vigente desde</th><th>Publicação</th><th>Status</th></tr>' +
           '<tr><td><b style="font-weight:600">v2 · programa Partners</b></td><td>01/12/2026</td><td>38 parceiros notificados</td><td><span class="badge b-verde">Vigente</span></td></tr>' +

@@ -1,6 +1,9 @@
 (function () {
   var I = window.CasaElo.icones;
   var APPBAR = '<div class="appbar"><div class="logo-app">CASA ELO <span>PARTNERS</span></div></div>';
+  var BUSCA = function (txt) {
+    return '<div class="campo" style="margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 4.2 4.2"/></svg>Buscar ' + txt + '</div>';
+  };
 
 window.CasaEloTELAS_APP2 = [
 
@@ -35,6 +38,7 @@ window.CasaEloTELAS_APP2 = [
       '<div class="abas"><button type="button" aria-pressed="true">Meus imóveis</button><button type="button" data-go="financeiro" aria-pressed="false">Financeiro</button></div>' +
       '<div class="h4" style="margin-top:12px">Meus imóveis</div>' +
       '<div class="sub">Somente o seu portfólio — o financeiro fica na aba ao lado.</div>' +
+      BUSCA("por endereço ou status do imóvel") +
       '<div class="rotulo" style="margin-top:14px">Portfólio</div>' +
       '<div class="cartoes" style="margin-bottom:2px">' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-verde">à venda</span></div><b>Casa 3 dormitórios · Passo da Areia</b><small>R$ 620.000 · na vitrine desde 18 nov</small></div>' +
@@ -58,6 +62,7 @@ window.CasaEloTELAS_APP2 = [
         '<div><div class="sub">Comissões geradas</div><div class="preco conta" data-para="12350" data-prefixo="R$ " style="font-size:24px">R$ 12.350</div></div>' +
         '<span class="badge b-verm" style="text-align:right">2 vendas<br>aprovadas</span>' +
       "</div>" +
+      BUSCA("por imóvel, data ou valor") +
       '<div class="rotulo">Extrato de comissões</div>' +
       '<div class="cartoes" style="margin-bottom:0">' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg></span><span class="valor pos">+ R$ 4.200</span></div><b>Comissão · venda Jardim Europa</b><small>27 nov · liberada para pagamento</small></div>' +
@@ -102,6 +107,7 @@ window.CasaEloTELAS_APP2 = [
         '<div><div class="sub">Saldo de pontos</div><div class="preco conta" data-para="240" style="font-size:24px">240</div></div>' +
         '<span class="badge b-verm" style="text-align:right">+60 pontos<br>por venda aprovada</span>' +
       "</div>" +
+      BUSCA("benefício ou resgate") +
       '<div class="rotulo">Disponíveis para resgate</div>' +
       '<button class="card click" type="button" data-aviso="No aplicativo, confirma o resgate com os pontos e o voucher chega no seu e-mail." style="display:block;width:100%;text-align:left;padding:0;overflow:hidden">' +
         '<div class="foto" style="border-radius:17px 17px 0 0">Curso · Parceiro Academy</div>' +
@@ -142,7 +148,8 @@ window.CasaEloTELAS_APP2 = [
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Alertas</div>' +
       '<div class="sub">Avisos direcionados do time Casa Elo: preço, lançamentos, comissão e benefícios.</div>' +
-      '<div class="cartoes" style="margin-top:14px;margin-bottom:0">' +
+      BUSCA("entre os seus alertas") +
+      '<div class="cartoes" style="margin-top:12px;margin-bottom:0">' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 14 4-4 4 4 6-7 4 3"/><path d="M3 21h18"/></svg></span><span class="badge b-verde">−8%</span></div><b>Redução de preço</b><small>Casa em condomínio · Alphaville caiu para R$ 1,85 mi.</small></div>' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg></span><span class="badge b-verm">novo</span></div><b>Novo lançamento exclusivo</b><small>Apto beira-mar só para parceiros até sexta.</small></div>' +
           '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3"/></svg></span><span class="valor pos">R$ 4.200</span></div><b>Comissão liberada</b><small>Repasse da venda do Jardim Europa.</small></div>' +
@@ -169,7 +176,8 @@ window.CasaEloTELAS_APP2 = [
         '<div class="barra" style="--w:74"><i></i></div>' +
         '<div class="sub" style="margin-top:8px">Faltam 2 vendas ou R$ 3.000 de comissão no semestre.</div>' +
       "</div>" +
-      '<div class="rotulo">Conquistas</div>' +
+      BUSCA("entre as suas conquistas") +
+      '<div class="rotulo" style="margin-top:10px">Conquistas</div>' +
       '<div class="cartoes" style="margin-bottom:0">' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0z"/><path d="M6 6H3.5a1 1 0 0 0-1 1.2c.3 1.6 1.4 3.3 3.6 3.8M18 6h2.5a1 1 0 0 1 1 1.2c-.3 1.6-1.4 3.3-3.6 3.8"/></svg></span></div><b>Primeira venda</b><small>feita em abril</small></div>' +
         '<div class="item"><div class="item-topo"><span class="ico-topo neutro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-2 7.5 5.5-3 5.5 3-2-7.5"/></svg></span></div><b>5 vendas em 2026</b><small>meta anual batida em novembro</small></div>' +
@@ -261,7 +269,8 @@ window.CasaEloTELAS_APP2 = [
     '<div class="px">' +
       '<div class="h4" style="margin-top:4px">Revisão de 45 dias</div>' +
       '<div class="sub">A cada 45 dias o app pergunta se seus imóveis ainda estão disponíveis — é automático.</div>' +
-      '<div class="card" style="margin-top:14px">' +
+      BUSCA("por imóvel em revisão") +
+      '<div class="card" style="margin-top:12px">' +
         '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><b style="font-size:13px">Casa 3 dormitórios · Passo da Areia</b><span class="badge b-ouro">vence 05/12</span></div>' +
         '<div class="sub" style="margin-top:4px">Ainda está disponível para venda?</div>' +
         '<button class="botao" type="button" data-salvar="Renovando por 45 dias…" data-go="imoveis" style="margin-top:10px">Sim, renovar 45 dias</button>' +
